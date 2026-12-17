@@ -1,0 +1,10 @@
+{
+  "name": "js-interview-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JavaScript interview practice: implement the stubs, run the tests.",
+  "scripts": {
+    "test": "node run.js",
+    "solutions": "node run.js --solution"
+  }
+}
