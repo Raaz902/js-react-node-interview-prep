@@ -17,7 +17,7 @@
 | 🎤 | **Follow-ups** | what they ask next; click to reveal the answer |
 | ✅ | **Self-check** | quick quiz; answer before you click |
 
-> 🔽 **Minimise any question:** click the "Click to collapse / expand" line under its title. Click again to open it.
+> ▶️ **All questions start closed:** click "Click to open this question" under a title to expand it, and click again to fold it back.
 
 > 📐 **Reading order rule:** each question only builds on questions **above** it. Q(n) can be a prerequisite of Q(n+1), never the reverse. Read top to bottom like a book.
 
@@ -46,8 +46,8 @@
 
 ## Q1. call, apply and bind
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **JavaScript** · ⏱️ 8 min read (from scratch) · 🔗 Builds on: nothing · 📅 Asked: 2026-12-16</sub>
 
@@ -318,8 +318,8 @@ In **strict mode**, `this` is exactly `5`. In sloppy mode, it's wrapped into a `
 
 ## Q2. Classes, Static Methods and Prototypes (the Fruits question)
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **JavaScript** · ⏱️ 10 min read (from scratch) · 🔗 Builds on: Q1 (`call`) · 📅 Asked: 2026-12-16</sub>
 
@@ -624,8 +624,8 @@ On **`Fruits.prototype`**. `apple` only has `name` and `color`; it finds `getCol
 
 ## Q3. Arrow Functions vs Regular Functions
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **JavaScript** · ⏱️ 4 min read · 🔗 Builds on: Q1 (`this`, call/apply/bind), Q2 (prototypes, `new`) · 📅 Asked: 2026-12-15</sub>
 
@@ -754,8 +754,8 @@ No. It lives in a `const`/`let`, so it's in the **Temporal Dead Zone** until tha
 
 ## Q4. Pure Functions (and the "API that always returns 100" trap)
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **JavaScript / Functional programming** · ⏱️ 6 min read · 🔗 Builds on: nothing · 📅 Asked: 2026-12-16</sub>
 
@@ -940,8 +940,8 @@ Yes, **if that function is also pure**. One impure call inside makes the whole t
 
 ## Q5. The SOLID Principles
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **Design / Architecture** · ⏱️ 15 min read (full guide from scratch) · 🔗 Builds on: Q2 (classes, prototypes), Q3 (arrow functions) · 📅 Asked: 2026-12-15</sub>
 
@@ -1490,8 +1490,8 @@ Prefer **composition**. Deep inheritance trees cause Liskov problems and tight c
 
 ## Q6. Dependency Injection
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **Design / Architecture** · ⏱️ 5 min read · 🔗 Builds on: Q5 (classes, interfaces, the "D" in SOLID) · 📅 Asked: 2026-12-15</sub>
 
@@ -1609,8 +1609,8 @@ Inject a **clock**: `new ReportService({ now: () => new Date() })`. In tests, pa
 
 ## Q7. TypeScript: Record and Omit
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **TypeScript** · ⏱️ 6 min read · 🔗 Builds on: Q5 (interfaces) · 📅 Asked: 2026-12-16</sub>
 
@@ -1819,8 +1819,8 @@ type UpdateUser = Partial<Omit<User, 'id'>>;   // 🔥 combo: any field optional
 
 ## Q8. Calling a Child Component's Method from the Parent
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **React** · ⏱️ 6 min read · 🔗 Builds on: React basics (props, `useState`) · 📅 Asked: 2026-12-16</sub>
 
@@ -2003,8 +2003,8 @@ Passing the ref to `<input ref={ref} />` exposes the **whole DOM node**, so the 
 
 ## Q9. Hydration in React
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **React (SSR)** · ⏱️ 4 min read · 🔗 Builds on: React basics only · 📅 Asked: 2026-12-15</sub>
 
@@ -2115,8 +2115,8 @@ Server Components (Next.js App Router) run **only on the server** and send **no 
 
 ## Q10. Claude Code: What Are the Different Modes?
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **AI-assisted development** · ⏱️ 5 min read · 🔗 Builds on: nothing · 📅 Asked: 2026-12-16</sub>
 
@@ -2208,8 +2208,8 @@ Only in an **isolated** environment (a container or VM without secrets or produc
 
 ## Q11. Claude Code: Skills and Spec Files
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **AI-assisted development** · ⏱️ 7 min read · 🔗 Builds on: Q10 · 📅 Asked: 2026-12-16</sub>
 
@@ -2371,8 +2371,8 @@ Say **when** to use it and **what** it covers, using words people actually type:
 
 ## Q12. Keeping a Team Aligned with AI-Assisted Development
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **AI-assisted development / Teamwork** · ⏱️ 6 min read · 🔗 Builds on: Q10, Q11 · 📅 Asked: 2026-12-16</sub>
 
@@ -2481,8 +2481,8 @@ Deny rules in `.claude/settings.json` (for example, block reading `.env` files),
 
 ## Q13. How Do You Use Claude Code in Your Development? (Your Approach)
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **AI-assisted development** · ⏱️ 6 min read · 🔗 Builds on: Q10, Q11, Q12 · 📅 Asked: 2026-12-16</sub>
 
@@ -2583,8 +2583,8 @@ Insert in prerequisite order (never after a question that depends on it), renumb
 
 ## Q<n>. <Short Title>
 
-<details open class="q">
-<summary><b>🔽 Click to collapse / expand this question</b></summary>
+<details class="q">
+<summary><b>▶️ Click to open this question</b></summary>
 
 <sub>🏷️ **<Topic>** · ⏱️ <x> min read · 🔗 Builds on: <Qs or nothing> · 📅 Asked: <date>{ · 🏢 company}</sub>
 
