@@ -5,24 +5,6 @@
 
 ---
 
-## 🧭 How to read this doc
-
-| Icon | Section | Why it's there |
-|---|---|---|
-| ⚡ | **In 10 seconds** | the whole idea in one breath, for last-minute revision |
-| 🧠 | **Picture it** | a real-life analogy that makes it stick |
-| 🗣️ | **Say this** | an interview-ready answer, in spoken style |
-| 🔬 | **See it in code** | small runnable examples |
-| 🪤 | **Traps** | where people (and interviewers' trick questions) go wrong |
-| 🎤 | **Follow-ups** | what they ask next; click to reveal the answer |
-| ✅ | **Self-check** | quick quiz; answer before you click |
-
-> ▶️ **All questions start closed:** click "Click to open this question" under a title to expand it, and click again to fold it back.
-
-> 📐 **Reading order rule:** each question only builds on questions **above** it. Q(n) can be a prerequisite of Q(n+1), never the reverse. Read top to bottom like a book.
-
----
-
 ## 📚 Contents
 
 | # | Question | Topic | 🔗 Builds on | 🔥 How often asked |
