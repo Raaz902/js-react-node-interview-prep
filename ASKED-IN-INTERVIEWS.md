@@ -2,6 +2,8 @@
 
 > 💼 Every question here was **actually asked** in an interview.
 > Each one is written so you can **understand it, say it, and remember it** months from now.
+>
+> 🔄 This is a **living doc**: it keeps growing as new questions come up in interviews.
 
 ---
 
