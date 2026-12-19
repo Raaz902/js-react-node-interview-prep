@@ -9,84 +9,85 @@
 **Filter by topic:** click a topic to see only its questions.
 
 <details>
-<summary><b>JavaScript</b> (8)</summary>
+<summary><b>JavaScript</b> (9)</summary>
 
 - Q1. [Is everything in JavaScript an object?](#q1-is-everything-in-javascript-an-object)
 - Q2. [What is a prototype, and what is the prototype chain?](#q2-what-is-a-prototype-and-what-is-the-prototype-chain)
 - Q3. [What is the difference between `prototype` and `__proto__`?](#q3-what-is-the-difference-between-prototype-and-__proto__)
 - Q4. [What is a constructor function, and what does `new` do?](#q4-what-is-a-constructor-function-and-what-does-new-do)
-- Q5. [call, apply and bind](#q5-call-apply-and-bind)
-- Q6. [Classes, static methods and prototypes (Fruits)](#q6-classes-static-methods-and-prototypes-fruits)
-- Q7. [Arrow functions vs regular functions](#q7-arrow-functions-vs-regular-functions)
-- Q8. [Pure functions](#q8-pure-functions)
+- Q5. [Can any object be the prototype of another? (`setPrototypeOf`, `Object.create`, `instanceof`)](#q5-can-any-object-be-the-prototype-of-another-setprototypeof-objectcreate-instanceof)
+- Q6. [call, apply and bind](#q6-call-apply-and-bind)
+- Q7. [Classes, static methods and prototypes (Fruits)](#q7-classes-static-methods-and-prototypes-fruits)
+- Q8. [Arrow functions vs regular functions](#q8-arrow-functions-vs-regular-functions)
+- Q9. [Pure functions](#q9-pure-functions)
 
 </details>
 
 <details>
 <summary><b>Design principles</b> (2)</summary>
 
-- Q9. [SOLID principles](#q9-solid-principles)
-- Q10. [Dependency injection](#q10-dependency-injection)
+- Q10. [SOLID principles](#q10-solid-principles)
+- Q11. [Dependency injection](#q11-dependency-injection)
 
 </details>
 
 <details>
 <summary><b>TypeScript</b> (2)</summary>
 
-- Q11. [TypeScript: `type` vs `interface`](#q11-typescript-type-vs-interface)
-- Q12. [TypeScript: Record and Omit](#q12-typescript-record-and-omit)
+- Q12. [TypeScript: `type` vs `interface`](#q12-typescript-type-vs-interface)
+- Q13. [TypeScript: Record and Omit](#q13-typescript-record-and-omit)
 
 </details>
 
 <details>
 <summary><b>React</b> (9)</summary>
 
-- Q13. [Calling a child component's method from the parent](#q13-calling-a-child-components-method-from-the-parent)
-- Q14. [Controlled vs uncontrolled components](#q14-controlled-vs-uncontrolled-components)
-- Q15. [Lazy loading in React](#q15-lazy-loading-in-react)
-- Q16. [Hydration in React](#q16-hydration-in-react)
-- Q17. [Reconciliation in React](#q17-reconciliation-in-react)
-- Q18. [`useEffect` vs `useLayoutEffect`](#q18-useeffect-vs-uselayouteffect)
-- Q19. [How do you optimize React components?](#q19-how-do-you-optimize-react-components)
-- Q20. [Rendering a list with lakhs of items in React](#q20-rendering-a-list-with-lakhs-of-items-in-react)
-- Q21. [Context API vs Redux: how do you choose?](#q21-context-api-vs-redux-how-do-you-choose)
+- Q14. [Calling a child component's method from the parent](#q14-calling-a-child-components-method-from-the-parent)
+- Q15. [Controlled vs uncontrolled components](#q15-controlled-vs-uncontrolled-components)
+- Q16. [Lazy loading in React](#q16-lazy-loading-in-react)
+- Q17. [Hydration in React](#q17-hydration-in-react)
+- Q18. [Reconciliation in React](#q18-reconciliation-in-react)
+- Q19. [`useEffect` vs `useLayoutEffect`](#q19-useeffect-vs-uselayouteffect)
+- Q20. [How do you optimize React components?](#q20-how-do-you-optimize-react-components)
+- Q21. [Rendering a list with lakhs of items in React](#q21-rendering-a-list-with-lakhs-of-items-in-react)
+- Q22. [Context API vs Redux: how do you choose?](#q22-context-api-vs-redux-how-do-you-choose)
 
 </details>
 
 <details>
 <summary><b>Database</b> (1)</summary>
 
-- Q22. [How do you optimize a slow database query?](#q22-how-do-you-optimize-a-slow-database-query)
+- Q23. [How do you optimize a slow database query?](#q23-how-do-you-optimize-a-slow-database-query)
 
 </details>
 
 <details>
 <summary><b>System design</b> (1)</summary>
 
-- Q23. [Load balancer, circuit breaker and idempotency](#q23-load-balancer-circuit-breaker-and-idempotency)
+- Q24. [Load balancer, circuit breaker and idempotency](#q24-load-balancer-circuit-breaker-and-idempotency)
 
 </details>
 
 <details>
 <summary><b>Node.js & backend</b> (2)</summary>
 
-- Q24. [How do you handle millions of requests in Node.js?](#q24-how-do-you-handle-millions-of-requests-in-nodejs)
-- Q25. [How do you debug production bugs, and how do you log?](#q25-how-do-you-debug-production-bugs-and-how-do-you-log)
+- Q25. [How do you handle millions of requests in Node.js?](#q25-how-do-you-handle-millions-of-requests-in-nodejs)
+- Q26. [How do you debug production bugs, and how do you log?](#q26-how-do-you-debug-production-bugs-and-how-do-you-log)
 
 </details>
 
 <details>
 <summary><b>AI tools</b> (4)</summary>
 
-- Q26. [Claude Code: modes](#q26-claude-code-modes)
-- Q27. [Claude Code: skills and spec files](#q27-claude-code-skills-and-spec-files)
-- Q28. [Keeping a team aligned with AI-assisted development](#q28-keeping-a-team-aligned-with-ai-assisted-development)
-- Q29. [How you use Claude Code (your approach)](#q29-how-you-use-claude-code-your-approach)
+- Q27. [Claude Code: modes](#q27-claude-code-modes)
+- Q28. [Claude Code: skills and spec files](#q28-claude-code-skills-and-spec-files)
+- Q29. [Keeping a team aligned with AI-assisted development](#q29-keeping-a-team-aligned-with-ai-assisted-development)
+- Q30. [How you use Claude Code (your approach)](#q30-how-you-use-claude-code-your-approach)
 
 </details>
 
 <details open>
-<summary><b>All questions, in reading order</b> (29)</summary>
+<summary><b>All questions, in reading order</b> (30)</summary>
 
 | # | Question | Topic | Builds on |
 |---|---|---|---|
@@ -94,31 +95,32 @@
 | Q2 | [What is a prototype, and what is the prototype chain?](#q2-what-is-a-prototype-and-what-is-the-prototype-chain) | JavaScript | Q1 |
 | Q3 | [What is the difference between `prototype` and `__proto__`?](#q3-what-is-the-difference-between-prototype-and-__proto__) | JavaScript | Q2 |
 | Q4 | [What is a constructor function, and what does `new` do?](#q4-what-is-a-constructor-function-and-what-does-new-do) | JavaScript | Q2, Q3 |
-| Q5 | [call, apply and bind](#q5-call-apply-and-bind) | JavaScript | Q1, Q3 |
-| Q6 | [Classes, static methods and prototypes (Fruits)](#q6-classes-static-methods-and-prototypes-fruits) | JavaScript | Q2, Q4, Q5 |
-| Q7 | [Arrow functions vs regular functions](#q7-arrow-functions-vs-regular-functions) | JavaScript | Q5, Q6 |
-| Q8 | [Pure functions](#q8-pure-functions) | JavaScript | none |
-| Q9 | [SOLID principles](#q9-solid-principles) | Design principles | Q6 |
-| Q10 | [Dependency injection](#q10-dependency-injection) | Design principles | Q9 |
-| Q11 | [TypeScript: `type` vs `interface`](#q11-typescript-type-vs-interface) | TypeScript | Q9 (interfaces) |
-| Q12 | [TypeScript: Record and Omit](#q12-typescript-record-and-omit) | TypeScript | Q11 |
-| Q13 | [Calling a child component's method from the parent](#q13-calling-a-child-components-method-from-the-parent) | React | none |
-| Q14 | [Controlled vs uncontrolled components](#q14-controlled-vs-uncontrolled-components) | React | none |
-| Q15 | [Lazy loading in React](#q15-lazy-loading-in-react) | React | none |
-| Q16 | [Hydration in React](#q16-hydration-in-react) | React | Q15 (Suspense) |
-| Q17 | [Reconciliation in React](#q17-reconciliation-in-react) | React | none |
-| Q18 | [`useEffect` vs `useLayoutEffect`](#q18-useeffect-vs-uselayouteffect) | React | Q17 (commit phase) |
-| Q19 | [How do you optimize React components?](#q19-how-do-you-optimize-react-components) | React | Q8, Q15, Q17 |
-| Q20 | [Rendering a list with lakhs of items in React](#q20-rendering-a-list-with-lakhs-of-items-in-react) | React | Q19 |
-| Q21 | [Context API vs Redux: how do you choose?](#q21-context-api-vs-redux-how-do-you-choose) | React | Q8, Q10, Q19 |
-| Q22 | [How do you optimize a slow database query?](#q22-how-do-you-optimize-a-slow-database-query) | Database | none |
-| Q23 | [Load balancer, circuit breaker and idempotency](#q23-load-balancer-circuit-breaker-and-idempotency) | System design | none |
-| Q24 | [How do you handle millions of requests in Node.js?](#q24-how-do-you-handle-millions-of-requests-in-nodejs) | Node.js & backend | Q22, Q23 |
-| Q25 | [How do you debug production bugs, and how do you log?](#q25-how-do-you-debug-production-bugs-and-how-do-you-log) | Node.js & backend | Q23, Q24 |
-| Q26 | [Claude Code: modes](#q26-claude-code-modes) | AI tools | none |
-| Q27 | [Claude Code: skills and spec files](#q27-claude-code-skills-and-spec-files) | AI tools | Q26 |
-| Q28 | [Keeping a team aligned with AI-assisted development](#q28-keeping-a-team-aligned-with-ai-assisted-development) | AI tools | Q26, Q27 |
-| Q29 | [How you use Claude Code (your approach)](#q29-how-you-use-claude-code-your-approach) | AI tools | Q26–Q28 |
+| Q5 | [Can any object be the prototype of another? (`setPrototypeOf`, `Object.create`, `instanceof`)](#q5-can-any-object-be-the-prototype-of-another-setprototypeof-objectcreate-instanceof) | JavaScript | Q1, Q2, Q4 |
+| Q6 | [call, apply and bind](#q6-call-apply-and-bind) | JavaScript | Q1, Q2, Q3 |
+| Q7 | [Classes, static methods and prototypes (Fruits)](#q7-classes-static-methods-and-prototypes-fruits) | JavaScript | Q2, Q4, Q6 |
+| Q8 | [Arrow functions vs regular functions](#q8-arrow-functions-vs-regular-functions) | JavaScript | Q6, Q7 |
+| Q9 | [Pure functions](#q9-pure-functions) | JavaScript | none |
+| Q10 | [SOLID principles](#q10-solid-principles) | Design principles | Q7 |
+| Q11 | [Dependency injection](#q11-dependency-injection) | Design principles | Q10 |
+| Q12 | [TypeScript: `type` vs `interface`](#q12-typescript-type-vs-interface) | TypeScript | Q10 (interfaces) |
+| Q13 | [TypeScript: Record and Omit](#q13-typescript-record-and-omit) | TypeScript | Q12 |
+| Q14 | [Calling a child component's method from the parent](#q14-calling-a-child-components-method-from-the-parent) | React | none |
+| Q15 | [Controlled vs uncontrolled components](#q15-controlled-vs-uncontrolled-components) | React | none |
+| Q16 | [Lazy loading in React](#q16-lazy-loading-in-react) | React | none |
+| Q17 | [Hydration in React](#q17-hydration-in-react) | React | Q16 (Suspense) |
+| Q18 | [Reconciliation in React](#q18-reconciliation-in-react) | React | none |
+| Q19 | [`useEffect` vs `useLayoutEffect`](#q19-useeffect-vs-uselayouteffect) | React | Q18 (commit phase) |
+| Q20 | [How do you optimize React components?](#q20-how-do-you-optimize-react-components) | React | Q9, Q16, Q18 |
+| Q21 | [Rendering a list with lakhs of items in React](#q21-rendering-a-list-with-lakhs-of-items-in-react) | React | Q20 |
+| Q22 | [Context API vs Redux: how do you choose?](#q22-context-api-vs-redux-how-do-you-choose) | React | Q9, Q11, Q20 |
+| Q23 | [How do you optimize a slow database query?](#q23-how-do-you-optimize-a-slow-database-query) | Database | none |
+| Q24 | [Load balancer, circuit breaker and idempotency](#q24-load-balancer-circuit-breaker-and-idempotency) | System design | none |
+| Q25 | [How do you handle millions of requests in Node.js?](#q25-how-do-you-handle-millions-of-requests-in-nodejs) | Node.js & backend | Q23, Q24 |
+| Q26 | [How do you debug production bugs, and how do you log?](#q26-how-do-you-debug-production-bugs-and-how-do-you-log) | Node.js & backend | Q24, Q25 |
+| Q27 | [Claude Code: modes](#q27-claude-code-modes) | AI tools | none |
+| Q28 | [Claude Code: skills and spec files](#q28-claude-code-skills-and-spec-files) | AI tools | Q27 |
+| Q29 | [Keeping a team aligned with AI-assisted development](#q29-keeping-a-team-aligned-with-ai-assisted-development) | AI tools | Q27, Q28 |
+| Q30 | [How you use Claude Code (your approach)](#q30-how-you-use-claude-code-your-approach) | AI tools | Q27–Q29 |
 
 </details>
 
@@ -340,6 +342,44 @@ typeof Object.prototype;  // 'object'
 > 4. Every array and object has an **internal link** (`[[Prototype]]`) to its prototype.
 >
 > These two don't hold *every* method in JavaScript, only the ones for their own type. Strings get theirs from `String.prototype`, functions from `Function.prototype`, and so on.
+
+**The three built-in prototypes to know**
+
+| Prototype | Who inherits from it | Example methods |
+|---|---|---|
+| `Object.prototype` | ordinary objects (and, at the end of the chain, everything else) | `toString`, `hasOwnProperty` |
+| `Array.prototype` | arrays | `map`, `filter`, `push` |
+| `Function.prototype` | functions | `call`, `apply`, `bind` |
+
+Functions are objects too (Q1), so they have a chain like arrays do:
+
+```
+    numbers                user                 greet  (a function)
+       │                     │                     │
+       ▼                     │                     ▼
+Array.prototype              │             Function.prototype
+push, map, filter            │             call, apply, bind
+       │                     │                     │
+       └─────────────────────┼─────────────────────┘
+                             ▼
+                     Object.prototype
+                             │
+                             ▼
+                            null
+```
+
+```js
+function greet() {}
+const numbers = [10, 20, 30];
+const user = { name: 'Raaz' };
+
+Object.getPrototypeOf(greet) === Function.prototype;               // true
+Object.getPrototypeOf(numbers) === Array.prototype;                // true
+Object.getPrototypeOf(user) === Object.prototype;                  // true
+Object.getPrototypeOf(Function.prototype) === Object.prototype;    // true
+```
+
+Fun fact: `Function.prototype` is **itself a function** (`typeof Function.prototype` → `'function'`). Calling it does nothing and returns `undefined`. Just like `Array.prototype` is itself an array.
 
 **What does `Object.getPrototypeOf(x)` do?**
 
@@ -588,7 +628,192 @@ More: [03-prototypes/learn.md](03-prototypes/learn.md) · practise `myNew` in `0
 
 ---
 
-## Q5. call, apply and bind
+## Q5. Can any object be the prototype of another? (`setPrototypeOf`, `Object.create`, `instanceof`)
+
+<details class="q">
+<summary>Show answer</summary>
+
+**Short answer**
+
+Yes. **Any object** can be another object's prototype: a plain object, an array, a function, or a class instance. Arrays and functions are objects too (Q1).
+
+- `Object.create(proto)` makes a **new** object with `proto` as its prototype. Preferred.
+- `Object.setPrototypeOf(obj, proto)` **changes** an existing object's prototype. It works, but it's slow, so avoid it in hot code.
+
+Changing the prototype only changes **where properties are looked up**. It does **not** change what the object is: a plain object doesn't become an array or a function.
+
+**Array → array**
+
+```js
+const arr1 = [10, 20];
+const arr2 = [30, 40];
+Object.setPrototypeOf(arr1, arr2);
+
+arr2.label = 'from arr2';
+arr1.label;               // 'from arr2'  ← inherited
+arr1.length;              // 2            ← own property, never inherited
+arr1 instanceof Array;    // true         ← Array.prototype is still in the chain
+```
+
+```
+arr1  [10, 20]           own: 0, 1, length
+  │
+  ▼
+arr2  [30, 40]           own: 0, 1, length, label
+  │
+  ▼
+Array.prototype          push, map, ...
+  │
+  ▼
+Object.prototype ──▶ null
+```
+
+Indexes are just keys, so they **are** inherited when the parent has them:
+
+```js
+const a = [1, 2];
+const b = [7, 8, 9];
+Object.setPrototypeOf(a, b);
+
+a[2];       // 9  ← a has no index 2, found on b
+a.length;   // 2  ← a's own length
+```
+
+`arr1[2]` above was `undefined` only because `arr2` has no index 2 either. Inherited indexes **don't** increase the child's `length`.
+
+**Object → object** and **function → function**
+
+```js
+const obj1 = { name: 'Raaz' };
+const obj2 = { age: 25 };
+Object.setPrototypeOf(obj1, obj2);
+obj1.age;                 // 25
+
+function func1() { return 'I am func1'; }
+function func2() {}
+func2.helper = () => 'from func2';
+Object.setPrototypeOf(func1, func2);
+func1.helper();           // 'from func2'
+func1();                  // 'I am func1' ← still callable
+```
+
+```
+obj1 ──▶ obj2 ──▶ Object.prototype ──▶ null
+
+func1 ──▶ func2 ──▶ Function.prototype ──▶ Object.prototype ──▶ null
+```
+
+**Object → function**
+
+```js
+function parent() {}
+const child = { age: 25 };
+Object.setPrototypeOf(child, parent);
+
+child.name;          // 'parent'     ← inherited from the function
+typeof child.call;   // 'function'   ← inherited from Function.prototype
+child();             // ❌ TypeError: child is not a function
+```
+
+`child` can **read** the function's properties, but it can't be **called**. Being callable is part of what a function *is*, not something inherited.
+
+**Object ↔ array: you can replace `Array.prototype` in the chain**
+
+```
+Normal array:                    arr ──▶ Array.prototype ──▶ Object.prototype ──▶ null
+                                                (push, map ✓)
+
+After setPrototypeOf(arr, obj):  arr ──▶ obj ──▶ Object.prototype ──▶ null
+                                        (Array.prototype is gone: arr.push → undefined)
+```
+
+```js
+// array inherits from an object
+const arr = [10, 20];
+Object.setPrototypeOf(arr, { name: 'Raaz' });
+arr.name;                // 'Raaz'
+arr.push;                // undefined ← no Array.prototype any more
+Array.isArray(arr);      // true      ← still a real array
+arr instanceof Array;    // false     ← Array.prototype not in its chain
+
+// object inherits from an array
+const obj = { name: 'Raaz' };
+Object.setPrototypeOf(obj, [10, 20, 30]);
+obj[0];                  // 10        ← inherited index
+obj.length;              // 3         ← the parent array's length
+typeof obj.push;         // 'function'
+Array.isArray(obj);      // false     ← not a real array
+obj instanceof Array;    // true
+```
+
+**All 9 combinations are allowed.** Only the reachable methods change, never the type:
+
+| Child ↓ · Prototype → | object | array | function |
+|---|---|---|---|
+| **object** | normal | gets indexes, `push`, `map`; `instanceof Array` true, `Array.isArray` false | gets `call`, `bind`; still **not callable** |
+| **array** | **loses** `push`, `map`; `Array.isArray` true, `instanceof Array` false | normal | loses `map`, gets `bind`; `instanceof Function` true |
+| **function** | **loses** `call`, `bind`; still callable; `instanceof Function` false | gets indexes, loses `call`; `instanceof Array` true | normal |
+
+**Output question**
+
+```js
+const arr = [100, 200];
+Object.setPrototypeOf(arr, { 2: 300, name: 'Raaz' });
+
+arr[0];           // 100        own
+arr[2];           // 300        inherited index
+arr.length;       // 2          own; inherited indexes don't count
+typeof arr.map;   // 'undefined' Array.prototype is no longer in the chain
+```
+
+**What does `instanceof` check?**
+
+`x instanceof Y` walks up `x`'s prototype chain and asks: **is `Y.prototype` anywhere on it?**
+
+```js
+const fake = Object.setPrototypeOf({}, Array.prototype);
+
+fake instanceof Array;   // true  ← Array.prototype is in its chain
+Array.isArray(fake);     // false ← it's not a real array
+fake.length;             // 0     ← inherited Array.prototype.length, not its own
+```
+
+| Check | What it really asks |
+|---|---|
+| `x instanceof Array` | is `Array.prototype` somewhere in x's chain? |
+| `Array.isArray(x)` | is x **actually** an array? |
+
+That's why `Array.isArray()` is the reliable check for arrays.
+
+**Rules to remember**
+
+1. Prototype lookup works for normal **and** indexed properties.
+2. Own properties win over inherited ones (shadowing).
+3. Changing a prototype doesn't change the object's type.
+4. Inheriting from a function doesn't make an object callable.
+5. `instanceof` and `Array.isArray()` check different things. Even `typeof fn === 'function'` can be true while `fn instanceof Function` is false.
+6. Prototype loops aren't allowed.
+
+**Follow-ups**
+
+- **Should you do this in real code?** No. It removes built-in methods and slows the object down. It's for understanding how lookup works.
+- **Can you make a loop?** No. `Object.setPrototypeOf(obj2, obj1)` when `obj1` already inherits from `obj2` throws `TypeError: Cyclic __proto__ value`.
+- **Same property on both?** The child's own one wins: that's **shadowing** (see the Employee question in Q4).
+- **Can I set `fn.name` on a function?** No. `name` is read-only. `parent.name = 'x'` is silently ignored, or throws a `TypeError` in strict mode. You can see why:
+
+  ```js
+  Object.getOwnPropertyDescriptor(parent, 'name');
+  // { value: 'parent', writable: false, enumerable: false, configurable: true }
+  ```
+- **`Object.create` vs `setPrototypeOf`?** `Object.create` sets the link once, at creation: fast and clear. `setPrototypeOf` changes a live object, which makes engines drop their optimisations for it.
+- **`Object.create(null)`?** Makes an object with **no prototype at all**: no `toString`, no `hasOwnProperty`. Useful as a pure dictionary.
+
+More: [03-prototypes/learn.md](03-prototypes/learn.md)
+
+</details>
+
+---
+## Q6. call, apply and bind
 
 <details class="q">
 <summary>Show answer</summary>
@@ -633,7 +858,15 @@ fn.apply(thisValue, [arg1, arg2]);       // array or array-like
 const bound = fn.bind(thisValue, arg1);  // call bound(arg2) later
 ```
 
-All three live on `Function.prototype`, which is why every function has them.
+All three live on `Function.prototype`, which is why every function has them. When you write `greet.call(user)`:
+
+```
+greet.call
+  ① own property of greet?        no   (Object.hasOwn(greet, 'call') → false)
+  ② on Function.prototype?        yes  → run it with this = user
+```
+
+This is the same prototype lookup as `numbers.map` in Q2.
 
 **Example**
 
@@ -696,7 +929,7 @@ More: [02-this-call-apply-bind/learn.md](02-this-call-apply-bind/learn.md)
 
 ---
 
-## Q6. Classes, static methods and prototypes (Fruits)
+## Q7. Classes, static methods and prototypes (Fruits)
 
 <details class="q">
 <summary>Show answer</summary>
@@ -799,7 +1032,7 @@ More: [03-prototypes/learn.md](03-prototypes/learn.md)
 
 ---
 
-## Q7. Arrow functions vs regular functions
+## Q8. Arrow functions vs regular functions
 
 <details class="q">
 <summary>Show answer</summary>
@@ -857,7 +1090,7 @@ More: [02-this-call-apply-bind/learn.md](02-this-call-apply-bind/learn.md)
 
 ---
 
-## Q8. Pure functions
+## Q9. Pure functions
 
 <details class="q">
 <summary>Show answer</summary>
@@ -929,7 +1162,7 @@ More: [05-functional/learn.md](05-functional/learn.md)
 
 ---
 
-## Q9. SOLID principles
+## Q10. SOLID principles
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1069,7 +1302,7 @@ More: [25-testing-quality/learn.md](25-testing-quality/learn.md), section 8
 
 ---
 
-## Q10. Dependency injection
+## Q11. Dependency injection
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1136,7 +1369,7 @@ More: [25-testing-quality/learn.md](25-testing-quality/learn.md), section 9
 
 ---
 
-## Q11. TypeScript: `type` vs `interface`
+## Q12. TypeScript: `type` vs `interface`
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1208,7 +1441,7 @@ More: [20-typescript/learn.md](20-typescript/learn.md), section 3
 </details>
 
 ---
-## Q12. TypeScript: Record and Omit
+## Q13. TypeScript: Record and Omit
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1280,7 +1513,7 @@ More: [20-typescript/learn.md](20-typescript/learn.md), section 8
 
 ---
 
-## Q13. Calling a child component's method from the parent
+## Q14. Calling a child component's method from the parent
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1358,7 +1591,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), section 11
 
 ---
 
-## Q14. Controlled vs uncontrolled components
+## Q15. Controlled vs uncontrolled components
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1426,7 +1659,7 @@ More: [13-react/learn.md](13-react/learn.md), section 14
 </details>
 
 ---
-## Q15. Lazy loading in React
+## Q16. Lazy loading in React
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1558,7 +1791,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), sections 6 and 1
 
 ---
 
-## Q16. Hydration in React
+## Q17. Hydration in React
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1607,7 +1840,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), section 10
 
 ---
 
-## Q17. Reconciliation in React
+## Q18. Reconciliation in React
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1668,7 +1901,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), section 2 · [13
 </details>
 
 ---
-## Q18. `useEffect` vs `useLayoutEffect`
+## Q19. `useEffect` vs `useLayoutEffect`
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1721,7 +1954,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), section 3
 </details>
 
 ---
-## Q19. How do you optimize React components?
+## Q20. How do you optimize React components?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1737,7 +1970,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), section 3
    - `useCallback` / `useMemo` to keep the props of those memo children stable
    - split big Contexts; use stable `key`s
 3. **Do less per render:** `useMemo` for expensive calculations; `useTransition` / `useDeferredValue` for heavy updates.
-4. **Load less:** lazy loading (Q15), lazy images, smaller libraries.
+4. **Load less:** lazy loading (Q16), lazy images, smaller libraries.
 5. **Long lists:** render only the visible rows (virtualization).
 
 **Why components re-render**
@@ -1800,7 +2033,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), sections 4–6
 </details>
 
 ---
-## Q20. Rendering a list with lakhs of items in React
+## Q21. Rendering a list with lakhs of items in React
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1811,7 +2044,7 @@ Never put lakhs of elements in the DOM. The browser would freeze. Combine these:
 
 1. **Don't load it all:** server-side pagination or infinite scroll; filter and sort on the server.
 2. **Virtualization (windowing):** render only the ~20 rows that are visible, plus a few extra, and swap them as the user scrolls. Libraries: TanStack Virtual, react-window, react-virtuoso.
-3. **Cheap rows:** `React.memo` rows, `key={item.id}`, stable callbacks (Q19).
+3. **Cheap rows:** `React.memo` rows, `key={item.id}`, stable callbacks (Q20).
 4. **Fast typing:** debounce the search box; `useDeferredValue` for the filtered list.
 5. **Heavy sorting/filtering in the browser:** move it to a Web Worker.
 
@@ -1878,7 +2111,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), section 7
 </details>
 
 ---
-## Q21. Context API vs Redux: how do you choose?
+## Q22. Context API vs Redux: how do you choose?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -1961,17 +2194,17 @@ dispatch(addItem(course));
 
 **Follow-ups**
 
-- **Reducers must be pure (Q8).** Immer lets you write `state.items.push()` while still producing a new state object.
+- **Reducers must be pure (Q9).** Immer lets you write `state.items.push()` while still producing a new state object.
 - **Fixing Context re-renders?** Split it into several contexts, memoize the value, or move to a store with selectors.
 - **Zustand?** A small store with selectors and very little boilerplate; a middle ground.
-- **Context is a form of dependency injection (Q10):** components receive values instead of importing them.
+- **Context is a form of dependency injection (Q11):** components receive values instead of importing them.
 
 More: [13-react/learn.md](13-react/learn.md), sections 12–13 · [16-react-advanced/learn.md](16-react-advanced/learn.md), section 9
 
 </details>
 
 ---
-## Q22. How do you optimize a slow database query?
+## Q23. How do you optimize a slow database query?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -2057,7 +2290,7 @@ More: [22-sql/learn.md](22-sql/learn.md), sections 7 and 13 · [21-mongodb/learn
 </details>
 
 ---
-## Q23. Load balancer, circuit breaker and idempotency
+## Q24. Load balancer, circuit breaker and idempotency
 
 <details class="q">
 <summary>Show answer</summary>
@@ -2189,7 +2422,7 @@ More: [23-system-design/learn.md](23-system-design/learn.md), sections 3, 8, 9 �
 </details>
 
 ---
-## Q24. How do you handle millions of requests in Node.js?
+## Q25. How do you handle millions of requests in Node.js?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -2202,9 +2435,9 @@ Node handles many requests on one thread because it **never waits on I/O**: it s
 
 1. **Never block the event loop:** async I/O only; CPU-heavy work goes to worker threads or a queue.
 2. **Use every CPU core:** cluster mode or PM2 (`pm2 start app.js -i max`), or one container per core.
-3. **Scale out:** many **stateless** instances behind a load balancer (Q23). Sessions go in Redis, or use JWT.
+3. **Scale out:** many **stateless** instances behind a load balancer (Q24). Sessions go in Redis, or use JWT.
 4. **Cache:** CDN for static files, Redis for hot data, HTTP cache headers.
-5. **Protect the database:** indexes (Q22), connection pooling, read replicas.
+5. **Protect the database:** indexes (Q23), connection pooling, read replicas.
 6. **Queue slow work:** emails, PDFs, video → BullMQ/SQS + workers; reply `202 Accepted` right away.
 7. **Protect the system:** rate limiting, timeouts, circuit breakers, autoscaling.
 8. **Measure:** load test (k6, autocannon); watch p95/p99 latency, error rate, event-loop lag.
@@ -2278,7 +2511,7 @@ More: [17-node-advanced/learn.md](17-node-advanced/learn.md), sections 1–4 · 
 </details>
 
 ---
-## Q25. How do you debug production bugs, and how do you log?
+## Q26. How do you debug production bugs, and how do you log?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -2372,7 +2605,7 @@ More: [17-node-advanced/learn.md](17-node-advanced/learn.md), sections 9 and 12 
 </details>
 
 ---
-## Q26. Claude Code: modes
+## Q27. Claude Code: modes
 
 <details class="q">
 <summary>Show answer</summary>
@@ -2407,7 +2640,7 @@ It also runs in VS Code/JetBrains, a desktop app and the web.
 
 ---
 
-## Q27. Claude Code: skills and spec files
+## Q28. Claude Code: skills and spec files
 
 <details class="q">
 <summary>Show answer</summary>
@@ -2480,7 +2713,7 @@ Workflow:
 
 ---
 
-## Q28. Keeping a team aligned with AI-assisted development
+## Q29. Keeping a team aligned with AI-assisted development
 
 <details class="q">
 <summary>Show answer</summary>
@@ -2525,7 +2758,7 @@ repo/
 
 ---
 
-## Q29. How you use Claude Code (your approach)
+## Q30. How you use Claude Code (your approach)
 
 <details class="q">
 <summary>Show answer</summary>
