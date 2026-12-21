@@ -264,8 +264,6 @@
 
 </details>
 
-<p align="right"><a href="ASKED-IN-INTERVIEWS.md" class="close-all">Close all sections</a></p>
-
 ---
 
 <a id="javascript"></a>

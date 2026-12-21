@@ -100,32 +100,3 @@ h2 + details[open] > summary::before,
 details.q[open] > summary::before {
   transform: rotate(90deg);
 }
-
-/* ---- "Close all sections" link (below "All questions, in reading order") ----
-   Reopens this same file, and sections start closed. Built for GitHub;
-   the VS Code preview may not reload on it. */
-
-.close-all {
-  display: inline-block;
-  margin-top: 1rem;
-  padding: 0.25rem 0.85rem;
-  border-radius: 6px;
-  font-weight: 600;
-  text-decoration: none;
-  color: var(--vscode-button-foreground) !important;
-  background: var(--vscode-button-background);
-}
-
-.close-all:hover {
-  background: var(--vscode-button-hoverBackground);
-  text-decoration: none;
-}
-
-/* Show the link only while at least one section is open */
-p:has(> .close-all) {
-  display: none;
-}
-
-body:has(details:has(> summary h1)[open]) p:has(> .close-all) {
-  display: block;
-}

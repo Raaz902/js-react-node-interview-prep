@@ -87,8 +87,7 @@ for (const t of topics) {
 contents += `<details open>\n<summary><b>All questions, in reading order</b> (${rows.length})</summary>\n\n`;
 contents += '| # | Question | Topic | Builds on |\n|---|---|---|---|\n';
 contents += rows.map((r) => `| Q${r.n} | [${r.title}](${r.anchor}) | ${r.topic} | ${r.builds} |`).join('\n');
-// Close all: reloads the page; sections start closed. Works on GitHub (align=right is kept there).
-contents += '\n\n</details>\n\n<p align="right"><a href="ASKED-IN-INTERVIEWS.md" class="close-all">Close all sections</a></p>\n\n---\n\n';
+contents += '\n\n</details>\n\n---\n\n';
 
 fs.writeFileSync(DOC, header + contents + body + template);
 console.log(rebuild ? `Rebuilt. Total questions: ${rows.length}, sections: ${topics.length}` : `Inserted as Q${pos}. Total questions: ${rows.length}`);
