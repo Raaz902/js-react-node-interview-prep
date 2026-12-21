@@ -365,6 +365,39 @@ details, details > * { max-height: none; height: auto; }   /* no site rule may c
 }
 .iq-stats b { font-size: 1rem; }
 
+.iq-hero-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.iq-pdf {
+  position: relative;          /* above the decorative circles */
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 1.1rem;
+  border: 0;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #0e7490;
+  font: inherit;
+  font-size: 0.925rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px -4px rgba(0, 0, 0, 0.3);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.iq-pdf:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px -6px rgba(0, 0, 0, 0.35);
+}
+
+.iq-print-only { display: none; }
+
 @media (max-width: 640px) {
   .iq-hero { padding: 1.75rem 1.25rem 1.5rem; border-radius: 12px; }
 }
@@ -380,11 +413,18 @@ details, details > * { max-height: none; height: auto; }   /* no site rule may c
 <p class="iq-eyebrow">Real interview questions</p>
 <h1 id="top">${PAGE_TITLE}</h1>
 <p class="iq-lead">${intro.replace(/\n/g, ' ')}</p>
+<div class="iq-hero-foot">
 <ul class="iq-stats">
 <li><b>${questions}</b> questions</li>
 <li><b>${topics}</b> topics</li>
 <li>Updated <b>${updated}</b></li>
 </ul>
+<button type="button" class="iq-pdf" title="Opens the print dialog: choose Save as PDF">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg>
+Download PDF
+</button>
+</div>
+<p class="iq-print-only">Online version, always up to date: mohammadraaz.com/interview-questions</p>
 </header>`;
     })
     .replace(/<details class="section">/g, '<details class="iq-section">');
@@ -404,7 +444,47 @@ details, details > * { max-height: none; height: auto; }   /* no site rule may c
   const dir = path.join(outDir, 'src', 'components', 'InterviewPrep');
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'content.html'), reactBody);
-  fs.writeFileSync(path.join(dir, 'content.css'), scoped);
+  // Print / Save as PDF. Not run through the prefixer: it has to reach the site's header and footer.
+  const printCss = `
+/* ---- Print / Save as PDF ---- */
+@page { size: A4; margin: 14mm 12mm; }
+
+@media print {
+  /* Only the cheat sheet: hide the site's header, footer and WhatsApp button */
+  body:has(main.iq) .App > :not(main.iq),
+  body:has(main.iq) #root > :not(.App) { display: none !important; }
+
+  .iq {
+    max-width: none;
+    padding: 0;
+    font-size: 11pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Screen-only controls */
+  .iq .iq-pdf,
+  .iq .page-tools,
+  .iq .copy-btn,
+  .iq .toc-topics,
+  .iq #contents + p,
+  .iq details.q > summary { display: none !important; }
+  .iq .iq-print-only { display: block; margin: 1rem 0 0; font-size: 0.85rem; opacity: 0.9; }
+
+  .iq .iq-hero { box-shadow: none; }
+  .iq summary { list-style: none; }
+  .iq summary::-webkit-details-marker { display: none; }
+  .iq details.iq-section > summary::before { display: none !important; }
+
+  /* Each topic starts on a new page; keep blocks in one piece */
+  .iq details.iq-section { break-before: page; }
+  .iq h1, .iq h2, .iq h3 { break-after: avoid; }
+  .iq pre, .iq blockquote, .iq tr { break-inside: avoid; }
+  .iq pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .iq table { display: table; width: 100%; }
+}
+`;
+  fs.writeFileSync(path.join(dir, 'content.css'), scoped + printCss);
 
   // The old standalone files in public/ are replaced by the /interview-questions route
   for (const old of ['interview-questions.html', 'interview-questions.css']) {
