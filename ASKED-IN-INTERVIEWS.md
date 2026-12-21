@@ -100,7 +100,7 @@
 </details>
 
 <details class="toc-topic">
-<summary><b>Node.js & backend</b> <span class="count">8</span></summary>
+<summary><b>Node.js & backend</b> <span class="count">9</span></summary>
 
 [Go to the Node.js & backend section](#nodejs--backend)
 
@@ -110,18 +110,20 @@
 - <span class="qn">Q45</span> [How do you handle background tasks in Node.js?](#q45-how-do-you-handle-background-tasks-in-nodejs)
 - <span class="qn">Q46</span> [How do you handle millions of requests in Node.js?](#q46-how-do-you-handle-millions-of-requests-in-nodejs)
 - <span class="qn">Q47</span> [How do you debug production bugs, and how do you log?](#q47-how-do-you-debug-production-bugs-and-how-do-you-log)
-- <span class="qn">Q48</span> [What is load testing, and how do you do it?](#q48-what-is-load-testing-and-how-do-you-do-it)
-- <span class="qn">Q49</span> [How would you handle 10,000 concurrent users?](#q49-how-would-you-handle-10000-concurrent-users)
+- <span class="qn">Q48</span> [What do you take care of when integrating a third-party API?](#q48-what-do-you-take-care-of-when-integrating-a-third-party-api)
+- <span class="qn">Q49</span> [What is load testing, and how do you do it?](#q49-what-is-load-testing-and-how-do-you-do-it)
+- <span class="qn">Q50</span> [How would you handle 10,000 concurrent users?](#q50-how-would-you-handle-10000-concurrent-users)
 
 </details>
 
 <details class="toc-topic">
-<summary><b>AWS & DevOps</b> <span class="count">2</span></summary>
+<summary><b>AWS & DevOps</b> <span class="count">3</span></summary>
 
 [Go to the AWS & DevOps section](#aws--devops)
 
-- <span class="qn">Q50</span> [How do you give a user access to one particular S3 bucket?](#q50-how-do-you-give-a-user-access-to-one-particular-s3-bucket)
-- <span class="qn">Q51</span> [Do you work on CI/CD? How do you use GitLab CI/CD?](#q51-do-you-work-on-cicd-how-do-you-use-gitlab-cicd)
+- <span class="qn">Q51</span> [How do you give a user access to one particular S3 bucket?](#q51-how-do-you-give-a-user-access-to-one-particular-s3-bucket)
+- <span class="qn">Q52</span> [Do you work on CI/CD? How do you use GitLab CI/CD?](#q52-do-you-work-on-cicd-how-do-you-use-gitlab-cicd)
+- <span class="qn">Q53</span> [What checks do you do before taking a new feature or major change live?](#q53-what-checks-do-you-do-before-taking-a-new-feature-or-major-change-live)
 
 </details>
 
@@ -130,9 +132,9 @@
 
 [Go to the Real-world scenarios section](#real-world-scenarios)
 
-- <span class="qn">Q52</span> [API response time suddenly jumps from 200 ms to 5 seconds. What do you do?](#q52-api-response-time-suddenly-jumps-from-200-ms-to-5-seconds-what-do-you-do)
-- <span class="qn">Q53</span> [Payment is successful, but the order is still "pending". How do you handle it?](#q53-payment-is-successful-but-the-order-is-still-pending-how-do-you-handle-it)
-- <span class="qn">Q54</span> [A production deployment breaks existing functionality. What do you do?](#q54-a-production-deployment-breaks-existing-functionality-what-do-you-do)
+- <span class="qn">Q54</span> [API response time suddenly jumps from 200 ms to 5 seconds. What do you do?](#q54-api-response-time-suddenly-jumps-from-200-ms-to-5-seconds-what-do-you-do)
+- <span class="qn">Q55</span> [Payment is successful, but the order is still "pending". How do you handle it?](#q55-payment-is-successful-but-the-order-is-still-pending-how-do-you-handle-it)
+- <span class="qn">Q56</span> [A production deployment breaks existing functionality. What do you do?](#q56-a-production-deployment-breaks-existing-functionality-what-do-you-do)
 
 </details>
 
@@ -141,12 +143,12 @@
 
 [Go to the Ownership & teamwork section](#ownership--teamwork)
 
-- <span class="qn">Q55</span> [How would you take ownership of a completely new feature?](#q55-how-would-you-take-ownership-of-a-completely-new-feature)
-- <span class="qn">Q56</span> [Your manager gives you a five-day task but expects it in two days. What do you do?](#q56-your-manager-gives-you-a-five-day-task-but-expects-it-in-two-days-what-do-you-do)
-- <span class="qn">Q57</span> [How do you prioritise multiple tasks?](#q57-how-do-you-prioritise-multiple-tasks)
-- <span class="qn">Q58</span> [How do you handle disagreements with another developer?](#q58-how-do-you-handle-disagreements-with-another-developer)
-- <span class="qn">Q59</span> [How do you perform code reviews?](#q59-how-do-you-perform-code-reviews)
-- <span class="qn">Q60</span> [How do you help junior developers?](#q60-how-do-you-help-junior-developers)
+- <span class="qn">Q57</span> [How would you take ownership of a completely new feature?](#q57-how-would-you-take-ownership-of-a-completely-new-feature)
+- <span class="qn">Q58</span> [Your manager gives you a five-day task but expects it in two days. What do you do?](#q58-your-manager-gives-you-a-five-day-task-but-expects-it-in-two-days-what-do-you-do)
+- <span class="qn">Q59</span> [How do you prioritise multiple tasks?](#q59-how-do-you-prioritise-multiple-tasks)
+- <span class="qn">Q60</span> [How do you handle disagreements with another developer?](#q60-how-do-you-handle-disagreements-with-another-developer)
+- <span class="qn">Q61</span> [How do you perform code reviews?](#q61-how-do-you-perform-code-reviews)
+- <span class="qn">Q62</span> [How do you help junior developers?](#q62-how-do-you-help-junior-developers)
 
 </details>
 
@@ -155,14 +157,14 @@
 
 [Go to the AI tools section](#ai-tools)
 
-- <span class="qn">Q61</span> [What is Claude Code?](#q61-what-is-claude-code)
-- <span class="qn">Q62</span> [Claude Code: modes](#q62-claude-code-modes)
-- <span class="qn">Q63</span> [Claude Code: skills and spec files](#q63-claude-code-skills-and-spec-files)
-- <span class="qn">Q64</span> [Keeping a team aligned with AI-assisted development](#q64-keeping-a-team-aligned-with-ai-assisted-development)
-- <span class="qn">Q65</span> [How you use Claude Code (your approach)](#q65-how-you-use-claude-code-your-approach)
-- <span class="qn">Q66</span> [How do you verify AI-generated code?](#q66-how-do-you-verify-ai-generated-code)
-- <span class="qn">Q67</span> [What are the risks of using AI coding tools?](#q67-what-are-the-risks-of-using-ai-coding-tools)
-- <span class="qn">Q68</span> [Can AI replace software developers?](#q68-can-ai-replace-software-developers)
+- <span class="qn">Q63</span> [What is Claude Code?](#q63-what-is-claude-code)
+- <span class="qn">Q64</span> [Claude Code: modes](#q64-claude-code-modes)
+- <span class="qn">Q65</span> [Claude Code: skills and spec files](#q65-claude-code-skills-and-spec-files)
+- <span class="qn">Q66</span> [Keeping a team aligned with AI-assisted development](#q66-keeping-a-team-aligned-with-ai-assisted-development)
+- <span class="qn">Q67</span> [How you use Claude Code (your approach)](#q67-how-you-use-claude-code-your-approach)
+- <span class="qn">Q68</span> [How do you verify AI-generated code?](#q68-how-do-you-verify-ai-generated-code)
+- <span class="qn">Q69</span> [What are the risks of using AI coding tools?](#q69-what-are-the-risks-of-using-ai-coding-tools)
+- <span class="qn">Q70</span> [Can AI replace software developers?](#q70-can-ai-replace-software-developers)
 
 </details>
 
@@ -171,21 +173,21 @@
 
 [Go to the Behavioural & HR section](#behavioural--hr)
 
-- <span class="qn">Q69</span> [Why are you looking for a job change?](#q69-why-are-you-looking-for-a-job-change)
-- <span class="qn">Q70</span> [What is your biggest professional achievement?](#q70-what-is-your-biggest-professional-achievement)
-- <span class="qn">Q71</span> [What motivates you as a developer?](#q71-what-motivates-you-as-a-developer)
-- <span class="qn">Q72</span> [What is your biggest weakness?](#q72-what-is-your-biggest-weakness)
-- <span class="qn">Q73</span> [How do you handle feedback from your manager?](#q73-how-do-you-handle-feedback-from-your-manager)
-- <span class="qn">Q74</span> [Where do you see yourself in three years?](#q74-where-do-you-see-yourself-in-three-years)
-- <span class="qn">Q75</span> [Why should we hire you?](#q75-why-should-we-hire-you)
-- <span class="qn">Q76</span> ["Do you have any questions for me?"](#q76-do-you-have-any-questions-for-me)
+- <span class="qn">Q71</span> [Why are you looking for a job change?](#q71-why-are-you-looking-for-a-job-change)
+- <span class="qn">Q72</span> [What is your biggest professional achievement?](#q72-what-is-your-biggest-professional-achievement)
+- <span class="qn">Q73</span> [What motivates you as a developer?](#q73-what-motivates-you-as-a-developer)
+- <span class="qn">Q74</span> [What is your biggest weakness?](#q74-what-is-your-biggest-weakness)
+- <span class="qn">Q75</span> [How do you handle feedback from your manager?](#q75-how-do-you-handle-feedback-from-your-manager)
+- <span class="qn">Q76</span> [Where do you see yourself in three years?](#q76-where-do-you-see-yourself-in-three-years)
+- <span class="qn">Q77</span> [Why should we hire you?](#q77-why-should-we-hire-you)
+- <span class="qn">Q78</span> ["Do you have any questions for me?"](#q78-do-you-have-any-questions-for-me)
 
 </details>
 
 </div>
 
 <details open class="toc-all">
-<summary><b>All questions, in reading order</b> <span class="count">76</span></summary>
+<summary><b>All questions, in reading order</b> <span class="count">78</span></summary>
 
 | # | Question | Topic | Builds on |
 |---|---|---|---|
@@ -236,35 +238,37 @@
 | Q45 | [How do you handle background tasks in Node.js?](#q45-how-do-you-handle-background-tasks-in-nodejs) | <span class="tag">Node.js & backend</span> | Q42 |
 | Q46 | [How do you handle millions of requests in Node.js?](#q46-how-do-you-handle-millions-of-requests-in-nodejs) | <span class="tag">Node.js & backend</span> | Q34, Q39, Q40, Q45 |
 | Q47 | [How do you debug production bugs, and how do you log?](#q47-how-do-you-debug-production-bugs-and-how-do-you-log) | <span class="tag">Node.js & backend</span> | Q40, Q46 |
-| Q48 | [What is load testing, and how do you do it?](#q48-what-is-load-testing-and-how-do-you-do-it) | <span class="tag">Node.js & backend</span> | Q46, Q47 |
-| Q49 | [How would you handle 10,000 concurrent users?](#q49-how-would-you-handle-10000-concurrent-users) | <span class="tag">Node.js & backend</span> | Q40, Q46, Q48 |
-| Q50 | [How do you give a user access to one particular S3 bucket?](#q50-how-do-you-give-a-user-access-to-one-particular-s3-bucket) | <span class="tag">AWS & DevOps</span> | none |
-| Q51 | [Do you work on CI/CD? How do you use GitLab CI/CD?](#q51-do-you-work-on-cicd-how-do-you-use-gitlab-cicd) | <span class="tag">AWS & DevOps</span> | Q40, Q47 |
-| Q52 | [API response time suddenly jumps from 200 ms to 5 seconds. What do you do?](#q52-api-response-time-suddenly-jumps-from-200-ms-to-5-seconds-what-do-you-do) | <span class="tag">Real-world scenarios</span> | Q34, Q39, Q40, Q46–Q48 |
-| Q53 | [Payment is successful, but the order is still "pending". How do you handle it?](#q53-payment-is-successful-but-the-order-is-still-pending-how-do-you-handle-it) | <span class="tag">Real-world scenarios</span> | Q36, Q42, Q44, Q45 |
-| Q54 | [A production deployment breaks existing functionality. What do you do?](#q54-a-production-deployment-breaks-existing-functionality-what-do-you-do) | <span class="tag">Real-world scenarios</span> | Q47, Q51 |
-| Q55 | [How would you take ownership of a completely new feature?](#q55-how-would-you-take-ownership-of-a-completely-new-feature) | <span class="tag">Ownership & teamwork</span> | none |
-| Q56 | [Your manager gives you a five-day task but expects it in two days. What do you do?](#q56-your-manager-gives-you-a-five-day-task-but-expects-it-in-two-days-what-do-you-do) | <span class="tag">Ownership & teamwork</span> | Q55 |
-| Q57 | [How do you prioritise multiple tasks?](#q57-how-do-you-prioritise-multiple-tasks) | <span class="tag">Ownership & teamwork</span> | none |
-| Q58 | [How do you handle disagreements with another developer?](#q58-how-do-you-handle-disagreements-with-another-developer) | <span class="tag">Ownership & teamwork</span> | none |
-| Q59 | [How do you perform code reviews?](#q59-how-do-you-perform-code-reviews) | <span class="tag">Ownership & teamwork</span> | none |
-| Q60 | [How do you help junior developers?](#q60-how-do-you-help-junior-developers) | <span class="tag">Ownership & teamwork</span> | Q59 |
-| Q61 | [What is Claude Code?](#q61-what-is-claude-code) | <span class="tag">AI tools</span> | none |
-| Q62 | [Claude Code: modes](#q62-claude-code-modes) | <span class="tag">AI tools</span> | Q61 |
-| Q63 | [Claude Code: skills and spec files](#q63-claude-code-skills-and-spec-files) | <span class="tag">AI tools</span> | Q62 |
-| Q64 | [Keeping a team aligned with AI-assisted development](#q64-keeping-a-team-aligned-with-ai-assisted-development) | <span class="tag">AI tools</span> | Q62, Q63 |
-| Q65 | [How you use Claude Code (your approach)](#q65-how-you-use-claude-code-your-approach) | <span class="tag">AI tools</span> | Q62–Q64 |
-| Q66 | [How do you verify AI-generated code?](#q66-how-do-you-verify-ai-generated-code) | <span class="tag">AI tools</span> | Q43, Q65 |
-| Q67 | [What are the risks of using AI coding tools?](#q67-what-are-the-risks-of-using-ai-coding-tools) | <span class="tag">AI tools</span> | Q43, Q66 |
-| Q68 | [Can AI replace software developers?](#q68-can-ai-replace-software-developers) | <span class="tag">AI tools</span> | none |
-| Q69 | [Why are you looking for a job change?](#q69-why-are-you-looking-for-a-job-change) | <span class="tag">Behavioural & HR</span> | none |
-| Q70 | [What is your biggest professional achievement?](#q70-what-is-your-biggest-professional-achievement) | <span class="tag">Behavioural & HR</span> | Q55 |
-| Q71 | [What motivates you as a developer?](#q71-what-motivates-you-as-a-developer) | <span class="tag">Behavioural & HR</span> | Q70 |
-| Q72 | [What is your biggest weakness?](#q72-what-is-your-biggest-weakness) | <span class="tag">Behavioural & HR</span> | none |
-| Q73 | [How do you handle feedback from your manager?](#q73-how-do-you-handle-feedback-from-your-manager) | <span class="tag">Behavioural & HR</span> | Q59 |
-| Q74 | [Where do you see yourself in three years?](#q74-where-do-you-see-yourself-in-three-years) | <span class="tag">Behavioural & HR</span> | Q60 |
-| Q75 | [Why should we hire you?](#q75-why-should-we-hire-you) | <span class="tag">Behavioural & HR</span> | Q55, Q70 |
-| Q76 | ["Do you have any questions for me?"](#q76-do-you-have-any-questions-for-me) | <span class="tag">Behavioural & HR</span> | Q51, Q59 |
+| Q48 | [What do you take care of when integrating a third-party API?](#q48-what-do-you-take-care-of-when-integrating-a-third-party-api) | <span class="tag">Node.js & backend</span> | Q40, Q42–Q45, Q47 |
+| Q49 | [What is load testing, and how do you do it?](#q49-what-is-load-testing-and-how-do-you-do-it) | <span class="tag">Node.js & backend</span> | Q46, Q47 |
+| Q50 | [How would you handle 10,000 concurrent users?](#q50-how-would-you-handle-10000-concurrent-users) | <span class="tag">Node.js & backend</span> | Q40, Q46, Q49 |
+| Q51 | [How do you give a user access to one particular S3 bucket?](#q51-how-do-you-give-a-user-access-to-one-particular-s3-bucket) | <span class="tag">AWS & DevOps</span> | none |
+| Q52 | [Do you work on CI/CD? How do you use GitLab CI/CD?](#q52-do-you-work-on-cicd-how-do-you-use-gitlab-cicd) | <span class="tag">AWS & DevOps</span> | Q40, Q47 |
+| Q53 | [What checks do you do before taking a new feature or major change live?](#q53-what-checks-do-you-do-before-taking-a-new-feature-or-major-change-live) | <span class="tag">AWS & DevOps</span> | Q43, Q47, Q49, Q52 |
+| Q54 | [API response time suddenly jumps from 200 ms to 5 seconds. What do you do?](#q54-api-response-time-suddenly-jumps-from-200-ms-to-5-seconds-what-do-you-do) | <span class="tag">Real-world scenarios</span> | Q34, Q39, Q40, Q46–Q49 |
+| Q55 | [Payment is successful, but the order is still "pending". How do you handle it?](#q55-payment-is-successful-but-the-order-is-still-pending-how-do-you-handle-it) | <span class="tag">Real-world scenarios</span> | Q36, Q42, Q44, Q45 |
+| Q56 | [A production deployment breaks existing functionality. What do you do?](#q56-a-production-deployment-breaks-existing-functionality-what-do-you-do) | <span class="tag">Real-world scenarios</span> | Q47, Q52 |
+| Q57 | [How would you take ownership of a completely new feature?](#q57-how-would-you-take-ownership-of-a-completely-new-feature) | <span class="tag">Ownership & teamwork</span> | none |
+| Q58 | [Your manager gives you a five-day task but expects it in two days. What do you do?](#q58-your-manager-gives-you-a-five-day-task-but-expects-it-in-two-days-what-do-you-do) | <span class="tag">Ownership & teamwork</span> | Q57 |
+| Q59 | [How do you prioritise multiple tasks?](#q59-how-do-you-prioritise-multiple-tasks) | <span class="tag">Ownership & teamwork</span> | none |
+| Q60 | [How do you handle disagreements with another developer?](#q60-how-do-you-handle-disagreements-with-another-developer) | <span class="tag">Ownership & teamwork</span> | none |
+| Q61 | [How do you perform code reviews?](#q61-how-do-you-perform-code-reviews) | <span class="tag">Ownership & teamwork</span> | none |
+| Q62 | [How do you help junior developers?](#q62-how-do-you-help-junior-developers) | <span class="tag">Ownership & teamwork</span> | Q61 |
+| Q63 | [What is Claude Code?](#q63-what-is-claude-code) | <span class="tag">AI tools</span> | none |
+| Q64 | [Claude Code: modes](#q64-claude-code-modes) | <span class="tag">AI tools</span> | Q63 |
+| Q65 | [Claude Code: skills and spec files](#q65-claude-code-skills-and-spec-files) | <span class="tag">AI tools</span> | Q64 |
+| Q66 | [Keeping a team aligned with AI-assisted development](#q66-keeping-a-team-aligned-with-ai-assisted-development) | <span class="tag">AI tools</span> | Q64, Q65 |
+| Q67 | [How you use Claude Code (your approach)](#q67-how-you-use-claude-code-your-approach) | <span class="tag">AI tools</span> | Q64–Q66 |
+| Q68 | [How do you verify AI-generated code?](#q68-how-do-you-verify-ai-generated-code) | <span class="tag">AI tools</span> | Q43, Q67 |
+| Q69 | [What are the risks of using AI coding tools?](#q69-what-are-the-risks-of-using-ai-coding-tools) | <span class="tag">AI tools</span> | Q43, Q68 |
+| Q70 | [Can AI replace software developers?](#q70-can-ai-replace-software-developers) | <span class="tag">AI tools</span> | none |
+| Q71 | [Why are you looking for a job change?](#q71-why-are-you-looking-for-a-job-change) | <span class="tag">Behavioural & HR</span> | none |
+| Q72 | [What is your biggest professional achievement?](#q72-what-is-your-biggest-professional-achievement) | <span class="tag">Behavioural & HR</span> | Q57 |
+| Q73 | [What motivates you as a developer?](#q73-what-motivates-you-as-a-developer) | <span class="tag">Behavioural & HR</span> | Q72 |
+| Q74 | [What is your biggest weakness?](#q74-what-is-your-biggest-weakness) | <span class="tag">Behavioural & HR</span> | none |
+| Q75 | [How do you handle feedback from your manager?](#q75-how-do-you-handle-feedback-from-your-manager) | <span class="tag">Behavioural & HR</span> | Q61 |
+| Q76 | [Where do you see yourself in three years?](#q76-where-do-you-see-yourself-in-three-years) | <span class="tag">Behavioural & HR</span> | Q62 |
+| Q77 | [Why should we hire you?](#q77-why-should-we-hire-you) | <span class="tag">Behavioural & HR</span> | Q57, Q72 |
+| Q78 | ["Do you have any questions for me?"](#q78-do-you-have-any-questions-for-me) | <span class="tag">Behavioural & HR</span> | Q52, Q61 |
 
 </details>
 
@@ -4818,7 +4822,7 @@ More: [21-mongodb/learn.md](21-mongodb/learn.md), section 12 · [22-sql/learn.md
 <a id="nodejs--backend"></a>
 
 <details class="section">
-<summary><h1>Node.js & backend <sub>(Q42–Q49)</sub></h1></summary>
+<summary><h1>Node.js & backend <sub>(Q42–Q50)</sub></h1></summary>
 
 ## Q42. How do you prevent duplicate API requests?
 
@@ -5624,7 +5628,122 @@ More: [17-node-advanced/learn.md](17-node-advanced/learn.md), sections 9 and 12 
 
 ---
 
-## Q48. What is load testing, and how do you do it?
+## Q48. What do you take care of when integrating a third-party API?
+
+<details class="q">
+<summary>Show answer</summary>
+
+**Say it like this**
+
+> "I treat every third-party API as something that **will** be slow, fail, or change, and I design around that.
+>
+> 1. **Understand it first:** read the docs for auth, **rate limits**, error codes, **idempotency** support, webhooks, versioning and pricing. Start with their **sandbox / test keys**.
+> 2. **Keep secrets on the server:** keys go in env variables or a secrets manager, never in the frontend or Git, and only with the permissions we need.
+> 3. **Wrap it in one service/adapter**, so the rest of the code calls `paymentService.charge()`, not the vendor's SDK directly. Swapping or mocking the vendor touches one file.
+> 4. **Handle failure:** a **timeout** on every call, **retries with backoff** only for safe calls and only on 5xx/429, a **circuit breaker** and a **fallback** so our app stays up when they're down.
+> 5. **Don't trust their data:** validate the response shape, and for **webhooks** verify the **signature** and handle **duplicates**.
+> 6. **Respect their limits:** stay under the rate limit, **cache** responses that don't change often, and move slow or bulk calls to a **background queue**.
+> 7. **Observe it:** log every call (no secrets) with duration and status, and alert on error rate and latency.
+> 8. **Test it:** unit tests with a **mock**, integration tests against the sandbox, and edge cases like timeouts, 429s, and bad data."
+
+---
+
+```
+Our app ──▶ Adapter (one file) ──▶ timeout ──▶ retry? ──▶ circuit breaker ──▶ Vendor API
+                │                                                              │
+                │◀───────────── validate response, map errors ◀───────────────┘
+                │
+                └── logs + metrics (duration, status, vendor request id)
+
+Vendor ──▶ Webhook ──▶ verify signature ──▶ skip if already processed ──▶ queue ──▶ handle
+```
+
+---
+
+**The rules in a table**
+
+| Area | What to do | Why |
+|---|---|---|
+| **Auth & secrets** | Keys in env / secrets manager, server-side only, rotate them | A leaked key costs money or data |
+| **Timeouts** | Every call, e.g. 3–5 s | Without one, a slow vendor ties up our requests and connections |
+| **Retries** | Backoff + jitter; only 5xx, 429 and network errors; only if idempotent | Retrying a payment can **charge twice** (Q42) |
+| **Idempotency keys** | Send one on create/payment calls | Makes retries safe (Q40) |
+| **Circuit breaker + fallback** | Stop calling when it keeps failing; show cached data or "try later" | Their outage shouldn't become ours (Q40) |
+| **Rate limits** | Throttle, cache, batch; honour `Retry-After` | Avoid getting blocked |
+| **Validation** | Check the response before using it | APIs change and return surprises |
+| **Webhooks** | Verify signature, dedupe by event id, reply 200 fast, process in a queue | Webhooks can be faked, repeated and out of order (Q44, Q45) |
+| **Versioning** | Pin the API/SDK version; watch their changelog | Avoid silent breaking changes |
+| **Logging** | Duration, status, vendor request id; **mask** card numbers, tokens and PII | Debugging and support tickets (Q47) |
+| **Data & compliance** | Send only the fields they need; check where they store data | Privacy (GDPR/DPDP), PCI for cards |
+
+---
+
+**A safe wrapper (Node 18+)**
+
+```js
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function callApi(url, { method = 'GET', body, timeoutMs = 3000, retries = 2, idempotencyKey } = {}) {
+  const canRetry = method === 'GET' || Boolean(idempotencyKey);   // never blindly retry a payment
+
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const res = await fetch(url, {
+        method,
+        headers: {
+          'Content-Type': 'application/json',
+          ...(idempotencyKey && { 'Idempotency-Key': idempotencyKey }),
+        },
+        body: body && JSON.stringify(body),
+        signal: AbortSignal.timeout(timeoutMs),                    // don't wait forever
+      });
+
+      if (res.ok) return await res.json();
+
+      const retryable = res.status === 429 || res.status >= 500;  // 4xx = our bug, don't retry
+      if (!retryable || !canRetry || attempt >= retries) {
+        throw new Error(`Provider returned ${res.status}`);
+      }
+      const retryAfter = Number(res.headers.get('retry-after')) * 1000;
+      await sleep(retryAfter || 2 ** attempt * 200 + Math.random() * 100);  // backoff + jitter
+    } catch (err) {
+      const network = err.name === 'TimeoutError' || err.name === 'TypeError';
+      if (!network || !canRetry || attempt >= retries) throw err;
+      await sleep(2 ** attempt * 200 + Math.random() * 100);
+    }
+  }
+}
+```
+
+Tested against a fake provider:
+
+| Provider does | Result |
+|---|---|
+| 503, 503, then 200 on a GET | Retried twice, then succeeded |
+| 429 with `Retry-After: 1` | Waited 1 s, then succeeded |
+| 400 | Failed at once, **no retry** (our request is wrong) |
+| Takes 2 s, timeout 300 ms | `TimeoutError` after 300 ms |
+| 503 on a POST without an idempotency key | Failed at once, **no retry** |
+
+In production, wrap this in a circuit breaker (Q40), or use a library like `opossum` for the breaker and `p-retry` for retries.
+
+---
+
+**Follow-ups**
+
+- **The vendor is down. What does the user see?** Depends on the feature: cached data, a "we'll confirm shortly" state with a background retry, or a clear "try again later". Never a spinner forever.
+- **SDK or plain HTTP?** The official SDK if it's maintained (auth, retries, types for free), but still behind your own adapter.
+- **How do you test without hitting the real API?** Mock the adapter in unit tests, use the sandbox in integration tests, and record/replay responses (for example with `nock`).
+- **How do you know their API changed?** Pin versions, read their changelog, validate responses, and alert on new error codes.
+- **Where do you store their API key?** Env variable or AWS Secrets Manager / SSM, loaded at startup; different keys for test and live.
+
+> **Your story:** the Razorpay or SMS/email integration you built, and one failure you handled (timeout, duplicate webhook, rate limit).
+
+</details>
+
+---
+
+## Q49. What is load testing, and how do you do it?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -5782,7 +5901,7 @@ More: [17-node-advanced/learn.md](17-node-advanced/learn.md) (performance and sc
 
 ---
 
-## Q49. How would you handle 10,000 concurrent users?
+## Q50. How would you handle 10,000 concurrent users?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -5813,7 +5932,7 @@ Load test: 1 instance stays under p95 300 ms up to ~300 req/s
    → run 5–6 (headroom + one can fail)
 ```
 
-The numbers are examples: always use your own load-test results (Q48).
+The numbers are examples: always use your own load-test results (Q49).
 
 ---
 
@@ -5823,7 +5942,7 @@ The numbers are examples: always use your own load-test results (Q48).
 |---|---|---|
 | ➕ | **Clarify the numbers first** (users vs requests/sec) | Shows you size the problem before solving it |
 | ⬆️ | **Load testing moved to the start** | It's how you "identify the bottleneck", not an afterthought |
-| ➕ | **Don't block the event loop** | The most Node-specific point; one 20 ms block caps a server at ~50 req/s (Q48) |
+| ➕ | **Don't block the event loop** | The most Node-specific point; one 20 ms block caps a server at ~50 req/s (Q49) |
 | ➕ | **Stateless instances** (sessions in Redis/JWT) | Without this, a load balancer breaks logins |
 | ➕ | **CDN, autoscaling, read replicas** | Cheap, big wins at this scale |
 | ➕ | **Timeouts and circuit breakers** | One slow external API shouldn't take everything down (Q40) |
@@ -5850,9 +5969,9 @@ More: [17-node-advanced/learn.md](17-node-advanced/learn.md) · [23-system-desig
 <a id="aws--devops"></a>
 
 <details class="section">
-<summary><h1>AWS & DevOps <sub>(Q50–Q51)</sub></h1></summary>
+<summary><h1>AWS & DevOps <sub>(Q51–Q53)</sub></h1></summary>
 
-## Q50. How do you give a user access to one particular S3 bucket?
+## Q51. How do you give a user access to one particular S3 bucket?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6024,7 +6143,7 @@ More: [26-devops-aws/learn.md](26-devops-aws/learn.md) section 3 (IAM)
 
 ---
 
-## Q51. Do you work on CI/CD? How do you use GitLab CI/CD?
+## Q52. Do you work on CI/CD? How do you use GitLab CI/CD?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6191,14 +6310,93 @@ More: [26-devops-aws/learn.md](26-devops-aws/learn.md) section 8 (CI/CD pipeline
 
 ---
 
+## Q53. What checks do you do before taking a new feature or major change live?
+
+<details class="q">
+<summary>Show answer</summary>
+
+**Say it like this**
+
+> "Before anything big goes live, I check five things:
+>
+> 1. **It's correct:** the code is reviewed, the acceptance criteria are met, and unit, integration and key end-to-end tests pass in CI. QA or the product owner has signed it off on **staging**, which is set up like production.
+> 2. **It's safe:** no secrets in code, inputs are validated, auth and permission checks are in place, and dependencies have no known critical vulnerabilities.
+> 3. **It holds up:** slow queries are checked, and for a high-traffic change I've **load-tested** it.
+> 4. **Data and config are ready:** **migrations** are tested on a copy of production data and are backward compatible, a **backup** exists, and the environment variables, keys, feature flags and infrastructure are set up in production.
+> 5. **We can see it and undo it:** logs, metrics, dashboards and alerts are in place, and there's a **rollback plan**.
+>
+> Then I release it **gradually**, behind a **feature flag** or as a **canary** to a small share of users, and watch error rates and latency before turning it on for everyone. I also tell support and the team what's going out and when."
+
+---
+
+```
+Code ─▶ Review ─▶ CI: lint + tests + security scan ─▶ Staging + QA sign-off
+                                                            │
+             ┌──────────────────────────────────────────────┘
+             ▼
+  Ready to go?  migrations ✓  config/secrets ✓  monitoring ✓  rollback plan ✓
+             │
+             ▼
+  Release slowly: flag on for 5% / internal users ─▶ watch metrics ─▶ 25% ─▶ 100%
+             │                                            │
+             │                               errors up? ──▶ flag off / roll back
+             ▼
+  After release: watch dashboards for a few hours, then close the ticket
+```
+
+---
+
+**The checklist**
+
+| Area | Check |
+|---|---|
+| **Requirements** | Acceptance criteria met; product owner/QA signed off on staging |
+| **Code quality** | PR reviewed and approved; lint and type checks pass |
+| **Tests** | Unit + integration green in CI; key user flows tested end to end; old features still work (regression) |
+| **Security** | No secrets in code; validation and auth checks on new endpoints; `npm audit` / dependency scan clean (Q43) |
+| **Performance** | New queries use indexes; load-tested if traffic is high (Q49) |
+| **Database** | Migration tested on a copy of production data; **backward compatible**, so the old code still works during the rollout; backup taken |
+| **Config & infra** | Env variables, secrets, feature flags, queues, buckets and permissions all exist in **production**, not just staging |
+| **Third parties** | Live keys, not test keys; webhooks point to production; rate limits checked |
+| **Observability** | Logs, metrics, a dashboard and alerts for the new feature (Q47) |
+| **Rollout plan** | Feature flag or canary; who releases, when (not Friday evening), and who's watching |
+| **Rollback plan** | How to undo it in minutes: flag off, or redeploy the previous image; know if the migration can be undone |
+| **Communication** | Release notes; support team knows; stakeholders informed |
+
+---
+
+**Ways to release safely**
+
+| Method | How it works | Good for |
+|---|---|---|
+| **Feature flag** | Code is deployed but off; turn it on for some users | Big features; instant "off" switch without redeploying |
+| **Canary** | New version serves a small % of traffic first | Risky backend changes |
+| **Blue-green** | Two identical environments; switch traffic at once, switch back if needed | Fast, clean rollback |
+| **Rolling** | Replace servers one by one | Normal deploys with no downtime |
+
+---
+
+**Follow-ups**
+
+- **How do you make a migration safe?** Expand → migrate → contract: first add the new column (old code still works), deploy the code that uses it, backfill the data, and only remove the old column in a later release.
+- **Which metrics do you watch after release?** Error rate, p95 latency, the business metric the feature affects (sign-ups, payments), and CPU/memory.
+- **Who decides it's ready?** Engineering signs off on quality; the product owner on behaviour. For big releases, a short go/no-go check with both.
+- **Why not deploy on Friday evening?** Fewer people around to notice and fix problems. Release when the team can watch it.
+
+> **Your story:** a release you planned (for example the payment integration): what you checked, how you rolled it out, and what you watched afterwards.
+
+</details>
+
+---
+
 </details><!-- /section -->
 
 <a id="real-world-scenarios"></a>
 
 <details class="section">
-<summary><h1>Real-world scenarios <sub>(Q52–Q54)</sub></h1></summary>
+<summary><h1>Real-world scenarios <sub>(Q54–Q56)</sub></h1></summary>
 
-## Q52. API response time suddenly jumps from 200 ms to 5 seconds. What do you do?
+## Q54. API response time suddenly jumps from 200 ms to 5 seconds. What do you do?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6255,7 +6453,7 @@ Without tracing, log the time of each step with the request id.
 **Follow-ups**
 
 - **What's the first thing you'd look at?** The latency graph by endpoint and the deploy history: does the jump line up with a release?
-- **How would you have caught it earlier?** Alerts on p95 latency and error rate, and a load test before releases (Q48).
+- **How would you have caught it earlier?** Alerts on p95 latency and error rate, and a load test before releases (Q49).
 
 > **Your story:** have one real example ready: what got slow, how you found it, the fix, and the before/after numbers.
 
@@ -6265,7 +6463,7 @@ More: [17-node-advanced/learn.md](17-node-advanced/learn.md) · [22-sql/learn.md
 
 ---
 
-## Q53. Payment is successful, but the order is still "pending". How do you handle it?
+## Q55. Payment is successful, but the order is still "pending". How do you handle it?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6341,7 +6539,7 @@ More: Q44 (Razorpay flow) · [18-express-api/learn.md](18-express-api/learn.md) 
 
 ---
 
-## Q54. A production deployment breaks existing functionality. What do you do?
+## Q56. A production deployment breaks existing functionality. What do you do?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6375,7 +6573,7 @@ deploy v42 ─▶ alerts: errors ↑ ─▶ impact? ─▶ ROLL BACK to v41 ─�
 
 | Practice | Why it helps |
 |---|---|
-| Deploy the same image tag everywhere (commit SHA) | Rollback = redeploy the previous tag (Q51) |
+| Deploy the same image tag everywhere (commit SHA) | Rollback = redeploy the previous tag (Q52) |
 | **Backward-compatible migrations** (expand → migrate → contract) | Old code still works on the new schema, so code can roll back |
 | **Feature flags** | Turn off the broken feature without a redeploy |
 | **Canary / blue-green** releases | Only a few users see a bad version, briefly |
@@ -6398,7 +6596,7 @@ deploy v42 ─▶ alerts: errors ↑ ─▶ impact? ─▶ ROLL BACK to v41 ─�
 - **Roll back or fix forward?** Roll back when the fix isn't obvious or users are badly affected. Fix forward only for a tiny, well-understood fix.
 - **Data was already corrupted by the bad version?** Stop the bleeding, find affected records from logs/audit tables, and repair them with a reviewed script.
 
-More: Q47 (production debugging) · Q51 (CI/CD)
+More: Q47 (production debugging) · Q52 (CI/CD)
 
 </details>
 
@@ -6409,9 +6607,9 @@ More: Q47 (production debugging) · Q51 (CI/CD)
 <a id="ownership--teamwork"></a>
 
 <details class="section">
-<summary><h1>Ownership & teamwork <sub>(Q55–Q60)</sub></h1></summary>
+<summary><h1>Ownership & teamwork <sub>(Q57–Q62)</sub></h1></summary>
 
-## Q55. How would you take ownership of a completely new feature?
+## Q57. How would you take ownership of a completely new feature?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6462,7 +6660,7 @@ Understand ─▶ Design ─▶ Plan & risks ─▶ Build + test ─▶ Review �
 
 ---
 
-## Q56. Your manager gives you a five-day task but expects it in two days. What do you do?
+## Q58. Your manager gives you a five-day task but expects it in two days. What do you do?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6521,7 +6719,7 @@ Understand ─▶ Design ─▶ Plan & risks ─▶ Build + test ─▶ Review �
 
 ---
 
-## Q57. How do you prioritise multiple tasks?
+## Q59. How do you prioritise multiple tasks?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6574,7 +6772,7 @@ Understand ─▶ Design ─▶ Plan & risks ─▶ Build + test ─▶ Review �
 
 ---
 
-## Q58. How do you handle disagreements with another developer?
+## Q60. How do you handle disagreements with another developer?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6624,7 +6822,7 @@ Disagree ─▶ Listen & restate ─▶ Agree on criteria ─▶ Compare with da
 
 ---
 
-## Q59. How do you perform code reviews?
+## Q61. How do you perform code reviews?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6683,7 +6881,7 @@ Automated before a human looks: lint, format, type-check, unit tests in CI
 
 ---
 
-## Q60. How do you help junior developers?
+## Q62. How do you help junior developers?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6735,9 +6933,9 @@ Stuck ─▶ "What have you tried?" ─▶ hint / question ─▶ they solve it 
 <a id="ai-tools"></a>
 
 <details class="section">
-<summary><h1>AI tools <sub>(Q61–Q68)</sub></h1></summary>
+<summary><h1>AI tools <sub>(Q63–Q70)</sub></h1></summary>
 
-## Q61. What is Claude Code?
+## Q63. What is Claude Code?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6821,7 +7019,7 @@ You: "Add pagination to GET /orders, with tests"
 
 ---
 
-## Q62. Claude Code: modes
+## Q64. Claude Code: modes
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6856,7 +7054,7 @@ It also runs in VS Code/JetBrains, a desktop app and the web.
 
 ---
 
-## Q63. Claude Code: skills and spec files
+## Q65. Claude Code: skills and spec files
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6929,7 +7127,7 @@ Workflow:
 
 ---
 
-## Q64. Keeping a team aligned with AI-assisted development
+## Q66. Keeping a team aligned with AI-assisted development
 
 <details class="q">
 <summary>Show answer</summary>
@@ -6974,7 +7172,7 @@ repo/
 
 ---
 
-## Q65. How you use Claude Code (your approach)
+## Q67. How you use Claude Code (your approach)
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7016,7 +7214,7 @@ I stay responsible for every line that ships.
 
 ---
 
-## Q66. How do you verify AI-generated code?
+## Q68. How do you verify AI-generated code?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7094,7 +7292,7 @@ Human PR review (same bar as any code) ──▶ merge
 
 ---
 
-## Q67. What are the risks of using AI coding tools?
+## Q69. What are the risks of using AI coding tools?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7116,7 +7314,7 @@ Human PR review (same bar as any code) ──▶ merge
 
 | Risk | Example | Mitigation |
 |---|---|---|
-| Hallucinated API / package | Calls a function that doesn't exist; installs a look-alike package | Type-check, docs, verify packages before installing (Q66) |
+| Hallucinated API / package | Calls a function that doesn't exist; installs a look-alike package | Type-check, docs, verify packages before installing (Q68) |
 | Outdated knowledge | Uses a deprecated library API | Pin versions, check docs, tests |
 | Security bugs | String-built SQL, missing ownership check | Security review, SAST in CI (Q43) |
 | Data leak | Pasting `.env`, customer data or proprietary code into an unapproved tool | Approved tools only; block secret files; never use production data |
@@ -7160,7 +7358,7 @@ Human PR review (same bar as any code) ──▶ merge
 
 ---
 
-## Q68. Can AI replace software developers?
+## Q70. Can AI replace software developers?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7216,9 +7414,9 @@ Human PR review (same bar as any code) ──▶ merge
 <a id="behavioural--hr"></a>
 
 <details class="section">
-<summary><h1>Behavioural & HR <sub>(Q69–Q76)</sub></h1></summary>
+<summary><h1>Behavioural & HR <sub>(Q71–Q78)</sub></h1></summary>
 
-## Q69. Why are you looking for a job change?
+## Q71. Why are you looking for a job change?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7262,7 +7460,7 @@ The answer should be **20% past, 80% future**.
 
 ---
 
-## Q70. What is your biggest professional achievement?
+## Q72. What is your biggest professional achievement?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7310,7 +7508,7 @@ Situation ─▶ Task ─▶ Action (what I did) ─▶ Result (a number)
 
 ---
 
-## Q71. What motivates you as a developer?
+## Q73. What motivates you as a developer?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7349,7 +7547,7 @@ Impact on users  ─▶  Quality (fast, reliable, maintainable)  ─▶  Learnin
 
 ---
 
-## Q72. What is your biggest weakness?
+## Q74. What is your biggest weakness?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7393,7 +7591,7 @@ Real weakness  ─▶  Its impact (honest)  ─▶  What I do now  ─▶  Resul
 
 ---
 
-## Q73. How do you handle feedback from your manager?
+## Q75. How do you handle feedback from your manager?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7431,7 +7629,7 @@ Listen ─▶ Clarify (ask for an example) ─▶ Act ─▶ Follow up later
 **Follow-ups**
 
 - **Tell me about negative feedback you received.** Use the same STAR format: the feedback, what you changed, the result.
-- **How do you give feedback to others?** Specific, private, about the work not the person, with a suggestion (see Q59).
+- **How do you give feedback to others?** Specific, private, about the work not the person, with a suggestion (see Q61).
 
 > **Your story:** one real piece of feedback and what you changed because of it.
 
@@ -7439,7 +7637,7 @@ Listen ─▶ Clarify (ask for an example) ─▶ Act ─▶ Follow up later
 
 ---
 
-## Q74. Where do you see yourself in three years?
+## Q76. Where do you see yourself in three years?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7484,7 +7682,7 @@ get reviewed                    review and mentor others
 
 ---
 
-## Q75. Why should we hire you?
+## Q77. Why should we hire you?
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7530,7 +7728,7 @@ Before the interview, read the job description and pick the **3 things it asks f
 
 ---
 
-## Q76. "Do you have any questions for me?"
+## Q78. "Do you have any questions for me?"
 
 <details class="q">
 <summary>Show answer</summary>
@@ -7544,7 +7742,7 @@ Before the interview, read the job description and pick the **3 things it asks f
 | "What are the **biggest technical challenges** your team is facing right now?" | You care about the real engineering problems |
 | "What would you expect from someone in this role in the **first three months**?" | You're thinking about delivering, and it tells you how success is measured |
 | "What does the current **architecture and tech stack** look like?" | Technical curiosity about the product |
-| "How does the team handle **code reviews and production deployments**?" | You care about engineering practices (see Q51, Q59) |
+| "How does the team handle **code reviews and production deployments**?" | You care about engineering practices (see Q52, Q61) |
 | "How do developers **contribute to technical decisions**?" | You want ownership and growth |
 
 ```
