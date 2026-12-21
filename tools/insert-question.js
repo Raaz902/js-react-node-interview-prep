@@ -37,7 +37,7 @@ const sections = doc.slice(firstQ + 1, tplAt).replace(SECTION_OPEN, '').replace(
 // Existing topic + builds-on, read from the reading-order table
 const meta = {};
 for (const m of doc.matchAll(/^\| Q(\d+) \| \[.*?\]\(#.*?\) \| (.+?) \| (.+?) \|$/gm)) {
-  meta[m[1]] = { topic: m[2], builds: m[3] };
+  meta[m[1]] = { topic: m[2].replace(/<[^>]+>/g, ''), builds: m[3] };
 }
 
 // old number → new number
@@ -78,15 +78,18 @@ for (const t of topics) {
   body += idx.map((i) => texts[i]).join('');
   body += '</details><!-- /section -->\n\n';
 }
-let contents = '## Contents\n\n**Filter by topic:** click a topic to see only its questions.\n\n';
+// Contents: topic cards (toc-topics), then the reading-order table (toc-all).
+// The classes only add styling; GitHub shows plain dropdowns and a table.
+let contents = '## Contents\n\n**Filter by topic:** click a topic to see only its questions.\n\n<div class="toc-topics">\n\n';
 for (const t of topics) {
   const rs = rows.filter((r) => r.topic === t);
-  contents += `<details>\n<summary><b>${t}</b> (${rs.length})</summary>\n\n[Go to the ${t} section](${slug(t)})\n\n`;
-  contents += rs.map((r) => `- Q${r.n}. [${r.title}](${r.anchor})`).join('\n') + '\n\n</details>\n\n';
+  contents += `<details class="toc-topic">\n<summary><b>${t}</b> <span class="count">${rs.length}</span></summary>\n\n[Go to the ${t} section](${slug(t)})\n\n`;
+  contents += rs.map((r) => `- <span class="qn">Q${r.n}</span> [${r.title}](${r.anchor})`).join('\n') + '\n\n</details>\n\n';
 }
-contents += `<details open>\n<summary><b>All questions, in reading order</b> (${rows.length})</summary>\n\n`;
+contents += '</div>\n\n';
+contents += `<details open class="toc-all">\n<summary><b>All questions, in reading order</b> <span class="count">${rows.length}</span></summary>\n\n`;
 contents += '| # | Question | Topic | Builds on |\n|---|---|---|---|\n';
-contents += rows.map((r) => `| Q${r.n} | [${r.title}](${r.anchor}) | ${r.topic} | ${r.builds} |`).join('\n');
+contents += rows.map((r) => `| Q${r.n} | [${r.title}](${r.anchor}) | <span class="tag">${r.topic}</span> | ${r.builds} |`).join('\n');
 contents += '\n\n</details>\n\n---\n\n';
 
 fs.writeFileSync(DOC, header + contents + body + template);

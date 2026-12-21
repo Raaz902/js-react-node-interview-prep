@@ -8,259 +8,263 @@
 
 **Filter by topic:** click a topic to see only its questions.
 
-<details>
-<summary><b>JavaScript</b> (9)</summary>
+<div class="toc-topics">
+
+<details class="toc-topic">
+<summary><b>JavaScript</b> <span class="count">9</span></summary>
 
 [Go to the JavaScript section](#javascript)
 
-- Q1. [Is everything in JavaScript an object?](#q1-is-everything-in-javascript-an-object)
-- Q2. [What is a prototype, and what is the prototype chain?](#q2-what-is-a-prototype-and-what-is-the-prototype-chain)
-- Q3. [What is the difference between `prototype` and `__proto__`?](#q3-what-is-the-difference-between-prototype-and-__proto__)
-- Q4. [What is a constructor function, and what does `new` do?](#q4-what-is-a-constructor-function-and-what-does-new-do)
-- Q5. [Can any object be the prototype of another? (`setPrototypeOf`, `Object.create`, `instanceof`)](#q5-can-any-object-be-the-prototype-of-another-setprototypeof-objectcreate-instanceof)
-- Q6. [call, apply and bind](#q6-call-apply-and-bind)
-- Q7. [Classes, static methods and prototypes (Fruits)](#q7-classes-static-methods-and-prototypes-fruits)
-- Q8. [Arrow functions vs regular functions](#q8-arrow-functions-vs-regular-functions)
-- Q9. [Pure functions](#q9-pure-functions)
+- <span class="qn">Q1</span> [Is everything in JavaScript an object?](#q1-is-everything-in-javascript-an-object)
+- <span class="qn">Q2</span> [What is a prototype, and what is the prototype chain?](#q2-what-is-a-prototype-and-what-is-the-prototype-chain)
+- <span class="qn">Q3</span> [What is the difference between `prototype` and `__proto__`?](#q3-what-is-the-difference-between-prototype-and-__proto__)
+- <span class="qn">Q4</span> [What is a constructor function, and what does `new` do?](#q4-what-is-a-constructor-function-and-what-does-new-do)
+- <span class="qn">Q5</span> [Can any object be the prototype of another? (`setPrototypeOf`, `Object.create`, `instanceof`)](#q5-can-any-object-be-the-prototype-of-another-setprototypeof-objectcreate-instanceof)
+- <span class="qn">Q6</span> [call, apply and bind](#q6-call-apply-and-bind)
+- <span class="qn">Q7</span> [Classes, static methods and prototypes (Fruits)](#q7-classes-static-methods-and-prototypes-fruits)
+- <span class="qn">Q8</span> [Arrow functions vs regular functions](#q8-arrow-functions-vs-regular-functions)
+- <span class="qn">Q9</span> [Pure functions](#q9-pure-functions)
 
 </details>
 
-<details>
-<summary><b>Design principles</b> (2)</summary>
+<details class="toc-topic">
+<summary><b>Design principles</b> <span class="count">2</span></summary>
 
 [Go to the Design principles section](#design-principles)
 
-- Q10. [SOLID principles](#q10-solid-principles)
-- Q11. [Dependency injection](#q11-dependency-injection)
+- <span class="qn">Q10</span> [SOLID principles](#q10-solid-principles)
+- <span class="qn">Q11</span> [Dependency injection](#q11-dependency-injection)
 
 </details>
 
-<details>
-<summary><b>TypeScript</b> (2)</summary>
+<details class="toc-topic">
+<summary><b>TypeScript</b> <span class="count">2</span></summary>
 
 [Go to the TypeScript section](#typescript)
 
-- Q12. [TypeScript: `type` vs `interface`](#q12-typescript-type-vs-interface)
-- Q13. [TypeScript: Record and Omit](#q13-typescript-record-and-omit)
+- <span class="qn">Q12</span> [TypeScript: `type` vs `interface`](#q12-typescript-type-vs-interface)
+- <span class="qn">Q13</span> [TypeScript: Record and Omit](#q13-typescript-record-and-omit)
 
 </details>
 
-<details>
-<summary><b>React</b> (15)</summary>
+<details class="toc-topic">
+<summary><b>React</b> <span class="count">15</span></summary>
 
 [Go to the React section](#react)
 
-- Q14. [Calling a child component's method from the parent](#q14-calling-a-child-components-method-from-the-parent)
-- Q15. [Controlled vs uncontrolled components](#q15-controlled-vs-uncontrolled-components)
-- Q16. [What are Error Boundaries?](#q16-what-are-error-boundaries)
-- Q17. [Lazy loading in React](#q17-lazy-loading-in-react)
-- Q18. [SSR vs CSR (and SSG, ISR)](#q18-ssr-vs-csr-and-ssg-isr)
-- Q19. [Hydration in React](#q19-hydration-in-react)
-- Q20. [What is the Virtual DOM?](#q20-what-is-the-virtual-dom)
-- Q21. [Reconciliation in React](#q21-reconciliation-in-react)
-- Q22. [What causes a React component to re-render?](#q22-what-causes-a-react-component-to-re-render)
-- Q23. [`useEffect` and its cleanup function](#q23-useeffect-and-its-cleanup-function)
-- Q24. [`useEffect` vs `useLayoutEffect`](#q24-useeffect-vs-uselayouteffect)
-- Q25. [`useMemo` vs `useCallback`](#q25-usememo-vs-usecallback)
-- Q26. [How do you optimize React components?](#q26-how-do-you-optimize-react-components)
-- Q27. [Rendering a list with lakhs of items in React](#q27-rendering-a-list-with-lakhs-of-items-in-react)
-- Q28. [Context API vs Redux: how do you choose?](#q28-context-api-vs-redux-how-do-you-choose)
+- <span class="qn">Q14</span> [Calling a child component's method from the parent](#q14-calling-a-child-components-method-from-the-parent)
+- <span class="qn">Q15</span> [Controlled vs uncontrolled components](#q15-controlled-vs-uncontrolled-components)
+- <span class="qn">Q16</span> [What are Error Boundaries?](#q16-what-are-error-boundaries)
+- <span class="qn">Q17</span> [Lazy loading in React](#q17-lazy-loading-in-react)
+- <span class="qn">Q18</span> [SSR vs CSR (and SSG, ISR)](#q18-ssr-vs-csr-and-ssg-isr)
+- <span class="qn">Q19</span> [Hydration in React](#q19-hydration-in-react)
+- <span class="qn">Q20</span> [What is the Virtual DOM?](#q20-what-is-the-virtual-dom)
+- <span class="qn">Q21</span> [Reconciliation in React](#q21-reconciliation-in-react)
+- <span class="qn">Q22</span> [What causes a React component to re-render?](#q22-what-causes-a-react-component-to-re-render)
+- <span class="qn">Q23</span> [`useEffect` and its cleanup function](#q23-useeffect-and-its-cleanup-function)
+- <span class="qn">Q24</span> [`useEffect` vs `useLayoutEffect`](#q24-useeffect-vs-uselayouteffect)
+- <span class="qn">Q25</span> [`useMemo` vs `useCallback`](#q25-usememo-vs-usecallback)
+- <span class="qn">Q26</span> [How do you optimize React components?](#q26-how-do-you-optimize-react-components)
+- <span class="qn">Q27</span> [Rendering a list with lakhs of items in React](#q27-rendering-a-list-with-lakhs-of-items-in-react)
+- <span class="qn">Q28</span> [Context API vs Redux: how do you choose?](#q28-context-api-vs-redux-how-do-you-choose)
 
 </details>
 
-<details>
-<summary><b>Database</b> (11)</summary>
+<details class="toc-topic">
+<summary><b>Database</b> <span class="count">11</span></summary>
 
 [Go to the Database section](#database)
 
-- Q29. [What is database normalization? (1NF, 2NF, 3NF)](#q29-what-is-database-normalization-1nf-2nf-3nf)
-- Q30. [SQL joins and the differences between them](#q30-sql-joins-and-the-differences-between-them)
-- Q31. [How do you find the second-highest salary?](#q31-how-do-you-find-the-second-highest-salary)
-- Q32. [What is an index? Clustered vs non-clustered indexes](#q32-what-is-an-index-clustered-vs-non-clustered-indexes)
-- Q33. [What is a database execution plan?](#q33-what-is-a-database-execution-plan)
-- Q34. [How do you optimize a slow database query?](#q34-how-do-you-optimize-a-slow-database-query)
-- Q35. [What are ACID properties?](#q35-what-are-acid-properties)
-- Q36. [How do you manage database transactions?](#q36-how-do-you-manage-database-transactions)
-- Q37. [What is a deadlock, and how do you resolve it?](#q37-what-is-a-deadlock-and-how-do-you-resolve-it)
-- Q38. [DELETE vs TRUNCATE vs DROP](#q38-delete-vs-truncate-vs-drop)
-- Q39. [What is database connection pooling?](#q39-what-is-database-connection-pooling)
+- <span class="qn">Q29</span> [What is database normalization? (1NF, 2NF, 3NF)](#q29-what-is-database-normalization-1nf-2nf-3nf)
+- <span class="qn">Q30</span> [SQL joins and the differences between them](#q30-sql-joins-and-the-differences-between-them)
+- <span class="qn">Q31</span> [How do you find the second-highest salary?](#q31-how-do-you-find-the-second-highest-salary)
+- <span class="qn">Q32</span> [What is an index? Clustered vs non-clustered indexes](#q32-what-is-an-index-clustered-vs-non-clustered-indexes)
+- <span class="qn">Q33</span> [What is a database execution plan?](#q33-what-is-a-database-execution-plan)
+- <span class="qn">Q34</span> [How do you optimize a slow database query?](#q34-how-do-you-optimize-a-slow-database-query)
+- <span class="qn">Q35</span> [What are ACID properties?](#q35-what-are-acid-properties)
+- <span class="qn">Q36</span> [How do you manage database transactions?](#q36-how-do-you-manage-database-transactions)
+- <span class="qn">Q37</span> [What is a deadlock, and how do you resolve it?](#q37-what-is-a-deadlock-and-how-do-you-resolve-it)
+- <span class="qn">Q38</span> [DELETE vs TRUNCATE vs DROP](#q38-delete-vs-truncate-vs-drop)
+- <span class="qn">Q39</span> [What is database connection pooling?](#q39-what-is-database-connection-pooling)
 
 </details>
 
-<details>
-<summary><b>System design</b> (2)</summary>
+<details class="toc-topic">
+<summary><b>System design</b> <span class="count">2</span></summary>
 
 [Go to the System design section](#system-design)
 
-- Q40. [Load balancer, circuit breaker and idempotency](#q40-load-balancer-circuit-breaker-and-idempotency)
-- Q41. [How do you stop two users from booking the same ticket?](#q41-how-do-you-stop-two-users-from-booking-the-same-ticket)
+- <span class="qn">Q40</span> [Load balancer, circuit breaker and idempotency](#q40-load-balancer-circuit-breaker-and-idempotency)
+- <span class="qn">Q41</span> [How do you stop two users from booking the same ticket?](#q41-how-do-you-stop-two-users-from-booking-the-same-ticket)
 
 </details>
 
-<details>
-<summary><b>Node.js & backend</b> (8)</summary>
+<details class="toc-topic">
+<summary><b>Node.js & backend</b> <span class="count">8</span></summary>
 
 [Go to the Node.js & backend section](#nodejs--backend)
 
-- Q42. [How do you prevent duplicate API requests?](#q42-how-do-you-prevent-duplicate-api-requests)
-- Q43. [How do you secure REST APIs?](#q43-how-do-you-secure-rest-apis)
-- Q44. [What steps do you follow to integrate the Razorpay payment gateway?](#q44-what-steps-do-you-follow-to-integrate-the-razorpay-payment-gateway)
-- Q45. [How do you handle background tasks in Node.js?](#q45-how-do-you-handle-background-tasks-in-nodejs)
-- Q46. [How do you handle millions of requests in Node.js?](#q46-how-do-you-handle-millions-of-requests-in-nodejs)
-- Q47. [How do you debug production bugs, and how do you log?](#q47-how-do-you-debug-production-bugs-and-how-do-you-log)
-- Q48. [What is load testing, and how do you do it?](#q48-what-is-load-testing-and-how-do-you-do-it)
-- Q49. [How would you handle 10,000 concurrent users?](#q49-how-would-you-handle-10000-concurrent-users)
+- <span class="qn">Q42</span> [How do you prevent duplicate API requests?](#q42-how-do-you-prevent-duplicate-api-requests)
+- <span class="qn">Q43</span> [How do you secure REST APIs?](#q43-how-do-you-secure-rest-apis)
+- <span class="qn">Q44</span> [What steps do you follow to integrate the Razorpay payment gateway?](#q44-what-steps-do-you-follow-to-integrate-the-razorpay-payment-gateway)
+- <span class="qn">Q45</span> [How do you handle background tasks in Node.js?](#q45-how-do-you-handle-background-tasks-in-nodejs)
+- <span class="qn">Q46</span> [How do you handle millions of requests in Node.js?](#q46-how-do-you-handle-millions-of-requests-in-nodejs)
+- <span class="qn">Q47</span> [How do you debug production bugs, and how do you log?](#q47-how-do-you-debug-production-bugs-and-how-do-you-log)
+- <span class="qn">Q48</span> [What is load testing, and how do you do it?](#q48-what-is-load-testing-and-how-do-you-do-it)
+- <span class="qn">Q49</span> [How would you handle 10,000 concurrent users?](#q49-how-would-you-handle-10000-concurrent-users)
 
 </details>
 
-<details>
-<summary><b>AWS & DevOps</b> (2)</summary>
+<details class="toc-topic">
+<summary><b>AWS & DevOps</b> <span class="count">2</span></summary>
 
 [Go to the AWS & DevOps section](#aws--devops)
 
-- Q50. [How do you give a user access to one particular S3 bucket?](#q50-how-do-you-give-a-user-access-to-one-particular-s3-bucket)
-- Q51. [Do you work on CI/CD? How do you use GitLab CI/CD?](#q51-do-you-work-on-cicd-how-do-you-use-gitlab-cicd)
+- <span class="qn">Q50</span> [How do you give a user access to one particular S3 bucket?](#q50-how-do-you-give-a-user-access-to-one-particular-s3-bucket)
+- <span class="qn">Q51</span> [Do you work on CI/CD? How do you use GitLab CI/CD?](#q51-do-you-work-on-cicd-how-do-you-use-gitlab-cicd)
 
 </details>
 
-<details>
-<summary><b>Real-world scenarios</b> (3)</summary>
+<details class="toc-topic">
+<summary><b>Real-world scenarios</b> <span class="count">3</span></summary>
 
 [Go to the Real-world scenarios section](#real-world-scenarios)
 
-- Q52. [API response time suddenly jumps from 200 ms to 5 seconds. What do you do?](#q52-api-response-time-suddenly-jumps-from-200-ms-to-5-seconds-what-do-you-do)
-- Q53. [Payment is successful, but the order is still "pending". How do you handle it?](#q53-payment-is-successful-but-the-order-is-still-pending-how-do-you-handle-it)
-- Q54. [A production deployment breaks existing functionality. What do you do?](#q54-a-production-deployment-breaks-existing-functionality-what-do-you-do)
+- <span class="qn">Q52</span> [API response time suddenly jumps from 200 ms to 5 seconds. What do you do?](#q52-api-response-time-suddenly-jumps-from-200-ms-to-5-seconds-what-do-you-do)
+- <span class="qn">Q53</span> [Payment is successful, but the order is still "pending". How do you handle it?](#q53-payment-is-successful-but-the-order-is-still-pending-how-do-you-handle-it)
+- <span class="qn">Q54</span> [A production deployment breaks existing functionality. What do you do?](#q54-a-production-deployment-breaks-existing-functionality-what-do-you-do)
 
 </details>
 
-<details>
-<summary><b>Ownership & teamwork</b> (6)</summary>
+<details class="toc-topic">
+<summary><b>Ownership & teamwork</b> <span class="count">6</span></summary>
 
 [Go to the Ownership & teamwork section](#ownership--teamwork)
 
-- Q55. [How would you take ownership of a completely new feature?](#q55-how-would-you-take-ownership-of-a-completely-new-feature)
-- Q56. [Your manager gives you a five-day task but expects it in two days. What do you do?](#q56-your-manager-gives-you-a-five-day-task-but-expects-it-in-two-days-what-do-you-do)
-- Q57. [How do you prioritise multiple tasks?](#q57-how-do-you-prioritise-multiple-tasks)
-- Q58. [How do you handle disagreements with another developer?](#q58-how-do-you-handle-disagreements-with-another-developer)
-- Q59. [How do you perform code reviews?](#q59-how-do-you-perform-code-reviews)
-- Q60. [How do you help junior developers?](#q60-how-do-you-help-junior-developers)
+- <span class="qn">Q55</span> [How would you take ownership of a completely new feature?](#q55-how-would-you-take-ownership-of-a-completely-new-feature)
+- <span class="qn">Q56</span> [Your manager gives you a five-day task but expects it in two days. What do you do?](#q56-your-manager-gives-you-a-five-day-task-but-expects-it-in-two-days-what-do-you-do)
+- <span class="qn">Q57</span> [How do you prioritise multiple tasks?](#q57-how-do-you-prioritise-multiple-tasks)
+- <span class="qn">Q58</span> [How do you handle disagreements with another developer?](#q58-how-do-you-handle-disagreements-with-another-developer)
+- <span class="qn">Q59</span> [How do you perform code reviews?](#q59-how-do-you-perform-code-reviews)
+- <span class="qn">Q60</span> [How do you help junior developers?](#q60-how-do-you-help-junior-developers)
 
 </details>
 
-<details>
-<summary><b>AI tools</b> (8)</summary>
+<details class="toc-topic">
+<summary><b>AI tools</b> <span class="count">8</span></summary>
 
 [Go to the AI tools section](#ai-tools)
 
-- Q61. [What is Claude Code?](#q61-what-is-claude-code)
-- Q62. [Claude Code: modes](#q62-claude-code-modes)
-- Q63. [Claude Code: skills and spec files](#q63-claude-code-skills-and-spec-files)
-- Q64. [Keeping a team aligned with AI-assisted development](#q64-keeping-a-team-aligned-with-ai-assisted-development)
-- Q65. [How you use Claude Code (your approach)](#q65-how-you-use-claude-code-your-approach)
-- Q66. [How do you verify AI-generated code?](#q66-how-do-you-verify-ai-generated-code)
-- Q67. [What are the risks of using AI coding tools?](#q67-what-are-the-risks-of-using-ai-coding-tools)
-- Q68. [Can AI replace software developers?](#q68-can-ai-replace-software-developers)
+- <span class="qn">Q61</span> [What is Claude Code?](#q61-what-is-claude-code)
+- <span class="qn">Q62</span> [Claude Code: modes](#q62-claude-code-modes)
+- <span class="qn">Q63</span> [Claude Code: skills and spec files](#q63-claude-code-skills-and-spec-files)
+- <span class="qn">Q64</span> [Keeping a team aligned with AI-assisted development](#q64-keeping-a-team-aligned-with-ai-assisted-development)
+- <span class="qn">Q65</span> [How you use Claude Code (your approach)](#q65-how-you-use-claude-code-your-approach)
+- <span class="qn">Q66</span> [How do you verify AI-generated code?](#q66-how-do-you-verify-ai-generated-code)
+- <span class="qn">Q67</span> [What are the risks of using AI coding tools?](#q67-what-are-the-risks-of-using-ai-coding-tools)
+- <span class="qn">Q68</span> [Can AI replace software developers?](#q68-can-ai-replace-software-developers)
 
 </details>
 
-<details>
-<summary><b>Behavioural & HR</b> (8)</summary>
+<details class="toc-topic">
+<summary><b>Behavioural & HR</b> <span class="count">8</span></summary>
 
 [Go to the Behavioural & HR section](#behavioural--hr)
 
-- Q69. [Why are you looking for a job change?](#q69-why-are-you-looking-for-a-job-change)
-- Q70. [What is your biggest professional achievement?](#q70-what-is-your-biggest-professional-achievement)
-- Q71. [What motivates you as a developer?](#q71-what-motivates-you-as-a-developer)
-- Q72. [What is your biggest weakness?](#q72-what-is-your-biggest-weakness)
-- Q73. [How do you handle feedback from your manager?](#q73-how-do-you-handle-feedback-from-your-manager)
-- Q74. [Where do you see yourself in three years?](#q74-where-do-you-see-yourself-in-three-years)
-- Q75. [Why should we hire you?](#q75-why-should-we-hire-you)
-- Q76. ["Do you have any questions for me?"](#q76-do-you-have-any-questions-for-me)
+- <span class="qn">Q69</span> [Why are you looking for a job change?](#q69-why-are-you-looking-for-a-job-change)
+- <span class="qn">Q70</span> [What is your biggest professional achievement?](#q70-what-is-your-biggest-professional-achievement)
+- <span class="qn">Q71</span> [What motivates you as a developer?](#q71-what-motivates-you-as-a-developer)
+- <span class="qn">Q72</span> [What is your biggest weakness?](#q72-what-is-your-biggest-weakness)
+- <span class="qn">Q73</span> [How do you handle feedback from your manager?](#q73-how-do-you-handle-feedback-from-your-manager)
+- <span class="qn">Q74</span> [Where do you see yourself in three years?](#q74-where-do-you-see-yourself-in-three-years)
+- <span class="qn">Q75</span> [Why should we hire you?](#q75-why-should-we-hire-you)
+- <span class="qn">Q76</span> ["Do you have any questions for me?"](#q76-do-you-have-any-questions-for-me)
 
 </details>
 
-<details open>
-<summary><b>All questions, in reading order</b> (76)</summary>
+</div>
+
+<details open class="toc-all">
+<summary><b>All questions, in reading order</b> <span class="count">76</span></summary>
 
 | # | Question | Topic | Builds on |
 |---|---|---|---|
-| Q1 | [Is everything in JavaScript an object?](#q1-is-everything-in-javascript-an-object) | JavaScript | none |
-| Q2 | [What is a prototype, and what is the prototype chain?](#q2-what-is-a-prototype-and-what-is-the-prototype-chain) | JavaScript | Q1 |
-| Q3 | [What is the difference between `prototype` and `__proto__`?](#q3-what-is-the-difference-between-prototype-and-__proto__) | JavaScript | Q2 |
-| Q4 | [What is a constructor function, and what does `new` do?](#q4-what-is-a-constructor-function-and-what-does-new-do) | JavaScript | Q2, Q3 |
-| Q5 | [Can any object be the prototype of another? (`setPrototypeOf`, `Object.create`, `instanceof`)](#q5-can-any-object-be-the-prototype-of-another-setprototypeof-objectcreate-instanceof) | JavaScript | Q1, Q2, Q4 |
-| Q6 | [call, apply and bind](#q6-call-apply-and-bind) | JavaScript | Q1, Q2, Q3 |
-| Q7 | [Classes, static methods and prototypes (Fruits)](#q7-classes-static-methods-and-prototypes-fruits) | JavaScript | Q2, Q4, Q6 |
-| Q8 | [Arrow functions vs regular functions](#q8-arrow-functions-vs-regular-functions) | JavaScript | Q6, Q7 |
-| Q9 | [Pure functions](#q9-pure-functions) | JavaScript | none |
-| Q10 | [SOLID principles](#q10-solid-principles) | Design principles | Q7 |
-| Q11 | [Dependency injection](#q11-dependency-injection) | Design principles | Q10 |
-| Q12 | [TypeScript: `type` vs `interface`](#q12-typescript-type-vs-interface) | TypeScript | Q10 (interfaces) |
-| Q13 | [TypeScript: Record and Omit](#q13-typescript-record-and-omit) | TypeScript | Q12 |
-| Q14 | [Calling a child component's method from the parent](#q14-calling-a-child-components-method-from-the-parent) | React | none |
-| Q15 | [Controlled vs uncontrolled components](#q15-controlled-vs-uncontrolled-components) | React | none |
-| Q16 | [What are Error Boundaries?](#q16-what-are-error-boundaries) | React | Q7 |
-| Q17 | [Lazy loading in React](#q17-lazy-loading-in-react) | React | Q16 |
-| Q18 | [SSR vs CSR (and SSG, ISR)](#q18-ssr-vs-csr-and-ssg-isr) | React | Q17 |
-| Q19 | [Hydration in React](#q19-hydration-in-react) | React | Q17 (Suspense), Q18 |
-| Q20 | [What is the Virtual DOM?](#q20-what-is-the-virtual-dom) | React | none |
-| Q21 | [Reconciliation in React](#q21-reconciliation-in-react) | React | Q20 |
-| Q22 | [What causes a React component to re-render?](#q22-what-causes-a-react-component-to-re-render) | React | Q20 |
-| Q23 | [`useEffect` and its cleanup function](#q23-useeffect-and-its-cleanup-function) | React | Q21 |
-| Q24 | [`useEffect` vs `useLayoutEffect`](#q24-useeffect-vs-uselayouteffect) | React | Q21, Q23 |
-| Q25 | [`useMemo` vs `useCallback`](#q25-usememo-vs-usecallback) | React | Q22 |
-| Q26 | [How do you optimize React components?](#q26-how-do-you-optimize-react-components) | React | Q9, Q17, Q20–Q22, Q25 |
-| Q27 | [Rendering a list with lakhs of items in React](#q27-rendering-a-list-with-lakhs-of-items-in-react) | React | Q26 |
-| Q28 | [Context API vs Redux: how do you choose?](#q28-context-api-vs-redux-how-do-you-choose) | React | Q9, Q11, Q22, Q26 |
-| Q29 | [What is database normalization? (1NF, 2NF, 3NF)](#q29-what-is-database-normalization-1nf-2nf-3nf) | Database | none |
-| Q30 | [SQL joins and the differences between them](#q30-sql-joins-and-the-differences-between-them) | Database | Q29 |
-| Q31 | [How do you find the second-highest salary?](#q31-how-do-you-find-the-second-highest-salary) | Database | none |
-| Q32 | [What is an index? Clustered vs non-clustered indexes](#q32-what-is-an-index-clustered-vs-non-clustered-indexes) | Database | none |
-| Q33 | [What is a database execution plan?](#q33-what-is-a-database-execution-plan) | Database | Q30, Q32 |
-| Q34 | [How do you optimize a slow database query?](#q34-how-do-you-optimize-a-slow-database-query) | Database | Q30, Q32, Q33 |
-| Q35 | [What are ACID properties?](#q35-what-are-acid-properties) | Database | none |
-| Q36 | [How do you manage database transactions?](#q36-how-do-you-manage-database-transactions) | Database | Q35 |
-| Q37 | [What is a deadlock, and how do you resolve it?](#q37-what-is-a-deadlock-and-how-do-you-resolve-it) | Database | Q36 |
-| Q38 | [DELETE vs TRUNCATE vs DROP](#q38-delete-vs-truncate-vs-drop) | Database | Q36 |
-| Q39 | [What is database connection pooling?](#q39-what-is-database-connection-pooling) | Database | Q36 |
-| Q40 | [Load balancer, circuit breaker and idempotency](#q40-load-balancer-circuit-breaker-and-idempotency) | System design | none |
-| Q41 | [How do you stop two users from booking the same ticket?](#q41-how-do-you-stop-two-users-from-booking-the-same-ticket) | System design | Q32–Q37, Q40 |
-| Q42 | [How do you prevent duplicate API requests?](#q42-how-do-you-prevent-duplicate-api-requests) | Node.js & backend | Q40, Q41 |
-| Q43 | [How do you secure REST APIs?](#q43-how-do-you-secure-rest-apis) | Node.js & backend | none |
-| Q44 | [What steps do you follow to integrate the Razorpay payment gateway?](#q44-what-steps-do-you-follow-to-integrate-the-razorpay-payment-gateway) | Node.js & backend | Q40, Q41 |
-| Q45 | [How do you handle background tasks in Node.js?](#q45-how-do-you-handle-background-tasks-in-nodejs) | Node.js & backend | Q42 |
-| Q46 | [How do you handle millions of requests in Node.js?](#q46-how-do-you-handle-millions-of-requests-in-nodejs) | Node.js & backend | Q34, Q39, Q40, Q45 |
-| Q47 | [How do you debug production bugs, and how do you log?](#q47-how-do-you-debug-production-bugs-and-how-do-you-log) | Node.js & backend | Q40, Q46 |
-| Q48 | [What is load testing, and how do you do it?](#q48-what-is-load-testing-and-how-do-you-do-it) | Node.js & backend | Q46, Q47 |
-| Q49 | [How would you handle 10,000 concurrent users?](#q49-how-would-you-handle-10000-concurrent-users) | Node.js & backend | Q40, Q46, Q48 |
-| Q50 | [How do you give a user access to one particular S3 bucket?](#q50-how-do-you-give-a-user-access-to-one-particular-s3-bucket) | AWS & DevOps | none |
-| Q51 | [Do you work on CI/CD? How do you use GitLab CI/CD?](#q51-do-you-work-on-cicd-how-do-you-use-gitlab-cicd) | AWS & DevOps | Q40, Q47 |
-| Q52 | [API response time suddenly jumps from 200 ms to 5 seconds. What do you do?](#q52-api-response-time-suddenly-jumps-from-200-ms-to-5-seconds-what-do-you-do) | Real-world scenarios | Q34, Q39, Q40, Q46–Q48 |
-| Q53 | [Payment is successful, but the order is still "pending". How do you handle it?](#q53-payment-is-successful-but-the-order-is-still-pending-how-do-you-handle-it) | Real-world scenarios | Q36, Q42, Q44, Q45 |
-| Q54 | [A production deployment breaks existing functionality. What do you do?](#q54-a-production-deployment-breaks-existing-functionality-what-do-you-do) | Real-world scenarios | Q47, Q51 |
-| Q55 | [How would you take ownership of a completely new feature?](#q55-how-would-you-take-ownership-of-a-completely-new-feature) | Ownership & teamwork | none |
-| Q56 | [Your manager gives you a five-day task but expects it in two days. What do you do?](#q56-your-manager-gives-you-a-five-day-task-but-expects-it-in-two-days-what-do-you-do) | Ownership & teamwork | Q55 |
-| Q57 | [How do you prioritise multiple tasks?](#q57-how-do-you-prioritise-multiple-tasks) | Ownership & teamwork | none |
-| Q58 | [How do you handle disagreements with another developer?](#q58-how-do-you-handle-disagreements-with-another-developer) | Ownership & teamwork | none |
-| Q59 | [How do you perform code reviews?](#q59-how-do-you-perform-code-reviews) | Ownership & teamwork | none |
-| Q60 | [How do you help junior developers?](#q60-how-do-you-help-junior-developers) | Ownership & teamwork | Q59 |
-| Q61 | [What is Claude Code?](#q61-what-is-claude-code) | AI tools | none |
-| Q62 | [Claude Code: modes](#q62-claude-code-modes) | AI tools | Q61 |
-| Q63 | [Claude Code: skills and spec files](#q63-claude-code-skills-and-spec-files) | AI tools | Q62 |
-| Q64 | [Keeping a team aligned with AI-assisted development](#q64-keeping-a-team-aligned-with-ai-assisted-development) | AI tools | Q62, Q63 |
-| Q65 | [How you use Claude Code (your approach)](#q65-how-you-use-claude-code-your-approach) | AI tools | Q62–Q64 |
-| Q66 | [How do you verify AI-generated code?](#q66-how-do-you-verify-ai-generated-code) | AI tools | Q43, Q65 |
-| Q67 | [What are the risks of using AI coding tools?](#q67-what-are-the-risks-of-using-ai-coding-tools) | AI tools | Q43, Q66 |
-| Q68 | [Can AI replace software developers?](#q68-can-ai-replace-software-developers) | AI tools | none |
-| Q69 | [Why are you looking for a job change?](#q69-why-are-you-looking-for-a-job-change) | Behavioural & HR | none |
-| Q70 | [What is your biggest professional achievement?](#q70-what-is-your-biggest-professional-achievement) | Behavioural & HR | Q55 |
-| Q71 | [What motivates you as a developer?](#q71-what-motivates-you-as-a-developer) | Behavioural & HR | Q70 |
-| Q72 | [What is your biggest weakness?](#q72-what-is-your-biggest-weakness) | Behavioural & HR | none |
-| Q73 | [How do you handle feedback from your manager?](#q73-how-do-you-handle-feedback-from-your-manager) | Behavioural & HR | Q59 |
-| Q74 | [Where do you see yourself in three years?](#q74-where-do-you-see-yourself-in-three-years) | Behavioural & HR | Q60 |
-| Q75 | [Why should we hire you?](#q75-why-should-we-hire-you) | Behavioural & HR | Q55, Q70 |
-| Q76 | ["Do you have any questions for me?"](#q76-do-you-have-any-questions-for-me) | Behavioural & HR | Q51, Q59 |
+| Q1 | [Is everything in JavaScript an object?](#q1-is-everything-in-javascript-an-object) | <span class="tag">JavaScript</span> | none |
+| Q2 | [What is a prototype, and what is the prototype chain?](#q2-what-is-a-prototype-and-what-is-the-prototype-chain) | <span class="tag">JavaScript</span> | Q1 |
+| Q3 | [What is the difference between `prototype` and `__proto__`?](#q3-what-is-the-difference-between-prototype-and-__proto__) | <span class="tag">JavaScript</span> | Q2 |
+| Q4 | [What is a constructor function, and what does `new` do?](#q4-what-is-a-constructor-function-and-what-does-new-do) | <span class="tag">JavaScript</span> | Q2, Q3 |
+| Q5 | [Can any object be the prototype of another? (`setPrototypeOf`, `Object.create`, `instanceof`)](#q5-can-any-object-be-the-prototype-of-another-setprototypeof-objectcreate-instanceof) | <span class="tag">JavaScript</span> | Q1, Q2, Q4 |
+| Q6 | [call, apply and bind](#q6-call-apply-and-bind) | <span class="tag">JavaScript</span> | Q1, Q2, Q3 |
+| Q7 | [Classes, static methods and prototypes (Fruits)](#q7-classes-static-methods-and-prototypes-fruits) | <span class="tag">JavaScript</span> | Q2, Q4, Q6 |
+| Q8 | [Arrow functions vs regular functions](#q8-arrow-functions-vs-regular-functions) | <span class="tag">JavaScript</span> | Q6, Q7 |
+| Q9 | [Pure functions](#q9-pure-functions) | <span class="tag">JavaScript</span> | none |
+| Q10 | [SOLID principles](#q10-solid-principles) | <span class="tag">Design principles</span> | Q7 |
+| Q11 | [Dependency injection](#q11-dependency-injection) | <span class="tag">Design principles</span> | Q10 |
+| Q12 | [TypeScript: `type` vs `interface`](#q12-typescript-type-vs-interface) | <span class="tag">TypeScript</span> | Q10 (interfaces) |
+| Q13 | [TypeScript: Record and Omit](#q13-typescript-record-and-omit) | <span class="tag">TypeScript</span> | Q12 |
+| Q14 | [Calling a child component's method from the parent](#q14-calling-a-child-components-method-from-the-parent) | <span class="tag">React</span> | none |
+| Q15 | [Controlled vs uncontrolled components](#q15-controlled-vs-uncontrolled-components) | <span class="tag">React</span> | none |
+| Q16 | [What are Error Boundaries?](#q16-what-are-error-boundaries) | <span class="tag">React</span> | Q7 |
+| Q17 | [Lazy loading in React](#q17-lazy-loading-in-react) | <span class="tag">React</span> | Q16 |
+| Q18 | [SSR vs CSR (and SSG, ISR)](#q18-ssr-vs-csr-and-ssg-isr) | <span class="tag">React</span> | Q17 |
+| Q19 | [Hydration in React](#q19-hydration-in-react) | <span class="tag">React</span> | Q17 (Suspense), Q18 |
+| Q20 | [What is the Virtual DOM?](#q20-what-is-the-virtual-dom) | <span class="tag">React</span> | none |
+| Q21 | [Reconciliation in React](#q21-reconciliation-in-react) | <span class="tag">React</span> | Q20 |
+| Q22 | [What causes a React component to re-render?](#q22-what-causes-a-react-component-to-re-render) | <span class="tag">React</span> | Q20 |
+| Q23 | [`useEffect` and its cleanup function](#q23-useeffect-and-its-cleanup-function) | <span class="tag">React</span> | Q21 |
+| Q24 | [`useEffect` vs `useLayoutEffect`](#q24-useeffect-vs-uselayouteffect) | <span class="tag">React</span> | Q21, Q23 |
+| Q25 | [`useMemo` vs `useCallback`](#q25-usememo-vs-usecallback) | <span class="tag">React</span> | Q22 |
+| Q26 | [How do you optimize React components?](#q26-how-do-you-optimize-react-components) | <span class="tag">React</span> | Q9, Q17, Q20–Q22, Q25 |
+| Q27 | [Rendering a list with lakhs of items in React](#q27-rendering-a-list-with-lakhs-of-items-in-react) | <span class="tag">React</span> | Q26 |
+| Q28 | [Context API vs Redux: how do you choose?](#q28-context-api-vs-redux-how-do-you-choose) | <span class="tag">React</span> | Q9, Q11, Q22, Q26 |
+| Q29 | [What is database normalization? (1NF, 2NF, 3NF)](#q29-what-is-database-normalization-1nf-2nf-3nf) | <span class="tag">Database</span> | none |
+| Q30 | [SQL joins and the differences between them](#q30-sql-joins-and-the-differences-between-them) | <span class="tag">Database</span> | Q29 |
+| Q31 | [How do you find the second-highest salary?](#q31-how-do-you-find-the-second-highest-salary) | <span class="tag">Database</span> | none |
+| Q32 | [What is an index? Clustered vs non-clustered indexes](#q32-what-is-an-index-clustered-vs-non-clustered-indexes) | <span class="tag">Database</span> | none |
+| Q33 | [What is a database execution plan?](#q33-what-is-a-database-execution-plan) | <span class="tag">Database</span> | Q30, Q32 |
+| Q34 | [How do you optimize a slow database query?](#q34-how-do-you-optimize-a-slow-database-query) | <span class="tag">Database</span> | Q30, Q32, Q33 |
+| Q35 | [What are ACID properties?](#q35-what-are-acid-properties) | <span class="tag">Database</span> | none |
+| Q36 | [How do you manage database transactions?](#q36-how-do-you-manage-database-transactions) | <span class="tag">Database</span> | Q35 |
+| Q37 | [What is a deadlock, and how do you resolve it?](#q37-what-is-a-deadlock-and-how-do-you-resolve-it) | <span class="tag">Database</span> | Q36 |
+| Q38 | [DELETE vs TRUNCATE vs DROP](#q38-delete-vs-truncate-vs-drop) | <span class="tag">Database</span> | Q36 |
+| Q39 | [What is database connection pooling?](#q39-what-is-database-connection-pooling) | <span class="tag">Database</span> | Q36 |
+| Q40 | [Load balancer, circuit breaker and idempotency](#q40-load-balancer-circuit-breaker-and-idempotency) | <span class="tag">System design</span> | none |
+| Q41 | [How do you stop two users from booking the same ticket?](#q41-how-do-you-stop-two-users-from-booking-the-same-ticket) | <span class="tag">System design</span> | Q32–Q37, Q40 |
+| Q42 | [How do you prevent duplicate API requests?](#q42-how-do-you-prevent-duplicate-api-requests) | <span class="tag">Node.js & backend</span> | Q40, Q41 |
+| Q43 | [How do you secure REST APIs?](#q43-how-do-you-secure-rest-apis) | <span class="tag">Node.js & backend</span> | none |
+| Q44 | [What steps do you follow to integrate the Razorpay payment gateway?](#q44-what-steps-do-you-follow-to-integrate-the-razorpay-payment-gateway) | <span class="tag">Node.js & backend</span> | Q40, Q41 |
+| Q45 | [How do you handle background tasks in Node.js?](#q45-how-do-you-handle-background-tasks-in-nodejs) | <span class="tag">Node.js & backend</span> | Q42 |
+| Q46 | [How do you handle millions of requests in Node.js?](#q46-how-do-you-handle-millions-of-requests-in-nodejs) | <span class="tag">Node.js & backend</span> | Q34, Q39, Q40, Q45 |
+| Q47 | [How do you debug production bugs, and how do you log?](#q47-how-do-you-debug-production-bugs-and-how-do-you-log) | <span class="tag">Node.js & backend</span> | Q40, Q46 |
+| Q48 | [What is load testing, and how do you do it?](#q48-what-is-load-testing-and-how-do-you-do-it) | <span class="tag">Node.js & backend</span> | Q46, Q47 |
+| Q49 | [How would you handle 10,000 concurrent users?](#q49-how-would-you-handle-10000-concurrent-users) | <span class="tag">Node.js & backend</span> | Q40, Q46, Q48 |
+| Q50 | [How do you give a user access to one particular S3 bucket?](#q50-how-do-you-give-a-user-access-to-one-particular-s3-bucket) | <span class="tag">AWS & DevOps</span> | none |
+| Q51 | [Do you work on CI/CD? How do you use GitLab CI/CD?](#q51-do-you-work-on-cicd-how-do-you-use-gitlab-cicd) | <span class="tag">AWS & DevOps</span> | Q40, Q47 |
+| Q52 | [API response time suddenly jumps from 200 ms to 5 seconds. What do you do?](#q52-api-response-time-suddenly-jumps-from-200-ms-to-5-seconds-what-do-you-do) | <span class="tag">Real-world scenarios</span> | Q34, Q39, Q40, Q46–Q48 |
+| Q53 | [Payment is successful, but the order is still "pending". How do you handle it?](#q53-payment-is-successful-but-the-order-is-still-pending-how-do-you-handle-it) | <span class="tag">Real-world scenarios</span> | Q36, Q42, Q44, Q45 |
+| Q54 | [A production deployment breaks existing functionality. What do you do?](#q54-a-production-deployment-breaks-existing-functionality-what-do-you-do) | <span class="tag">Real-world scenarios</span> | Q47, Q51 |
+| Q55 | [How would you take ownership of a completely new feature?](#q55-how-would-you-take-ownership-of-a-completely-new-feature) | <span class="tag">Ownership & teamwork</span> | none |
+| Q56 | [Your manager gives you a five-day task but expects it in two days. What do you do?](#q56-your-manager-gives-you-a-five-day-task-but-expects-it-in-two-days-what-do-you-do) | <span class="tag">Ownership & teamwork</span> | Q55 |
+| Q57 | [How do you prioritise multiple tasks?](#q57-how-do-you-prioritise-multiple-tasks) | <span class="tag">Ownership & teamwork</span> | none |
+| Q58 | [How do you handle disagreements with another developer?](#q58-how-do-you-handle-disagreements-with-another-developer) | <span class="tag">Ownership & teamwork</span> | none |
+| Q59 | [How do you perform code reviews?](#q59-how-do-you-perform-code-reviews) | <span class="tag">Ownership & teamwork</span> | none |
+| Q60 | [How do you help junior developers?](#q60-how-do-you-help-junior-developers) | <span class="tag">Ownership & teamwork</span> | Q59 |
+| Q61 | [What is Claude Code?](#q61-what-is-claude-code) | <span class="tag">AI tools</span> | none |
+| Q62 | [Claude Code: modes](#q62-claude-code-modes) | <span class="tag">AI tools</span> | Q61 |
+| Q63 | [Claude Code: skills and spec files](#q63-claude-code-skills-and-spec-files) | <span class="tag">AI tools</span> | Q62 |
+| Q64 | [Keeping a team aligned with AI-assisted development](#q64-keeping-a-team-aligned-with-ai-assisted-development) | <span class="tag">AI tools</span> | Q62, Q63 |
+| Q65 | [How you use Claude Code (your approach)](#q65-how-you-use-claude-code-your-approach) | <span class="tag">AI tools</span> | Q62–Q64 |
+| Q66 | [How do you verify AI-generated code?](#q66-how-do-you-verify-ai-generated-code) | <span class="tag">AI tools</span> | Q43, Q65 |
+| Q67 | [What are the risks of using AI coding tools?](#q67-what-are-the-risks-of-using-ai-coding-tools) | <span class="tag">AI tools</span> | Q43, Q66 |
+| Q68 | [Can AI replace software developers?](#q68-can-ai-replace-software-developers) | <span class="tag">AI tools</span> | none |
+| Q69 | [Why are you looking for a job change?](#q69-why-are-you-looking-for-a-job-change) | <span class="tag">Behavioural & HR</span> | none |
+| Q70 | [What is your biggest professional achievement?](#q70-what-is-your-biggest-professional-achievement) | <span class="tag">Behavioural & HR</span> | Q55 |
+| Q71 | [What motivates you as a developer?](#q71-what-motivates-you-as-a-developer) | <span class="tag">Behavioural & HR</span> | Q70 |
+| Q72 | [What is your biggest weakness?](#q72-what-is-your-biggest-weakness) | <span class="tag">Behavioural & HR</span> | none |
+| Q73 | [How do you handle feedback from your manager?](#q73-how-do-you-handle-feedback-from-your-manager) | <span class="tag">Behavioural & HR</span> | Q59 |
+| Q74 | [Where do you see yourself in three years?](#q74-where-do-you-see-yourself-in-three-years) | <span class="tag">Behavioural & HR</span> | Q60 |
+| Q75 | [Why should we hire you?](#q75-why-should-we-hire-you) | <span class="tag">Behavioural & HR</span> | Q55, Q70 |
+| Q76 | ["Do you have any questions for me?"](#q76-do-you-have-any-questions-for-me) | <span class="tag">Behavioural & HR</span> | Q51, Q59 |
 
 </details>
 

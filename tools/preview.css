@@ -100,3 +100,183 @@ h2 + details[open] > summary::before,
 details.q[open] > summary::before {
   transform: rotate(90deg);
 }
+
+/* ---- Contents ---- */
+
+/* Count badge next to a topic or the reading-order title */
+.toc-topic .count,
+.toc-all .count {
+  display: inline-block;
+  min-width: 1.6em;
+  margin-left: 0.4rem;
+  padding: 0 0.45em;
+  border-radius: 999px;
+  font-size: 0.75em;
+  font-weight: 700;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--vscode-textLink-foreground);
+  background: color-mix(in srgb, var(--vscode-textLink-foreground) 14%, transparent);
+}
+
+/* Topic filter: a grid of cards; an open card takes the full row */
+.toc-topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  align-items: start;   /* a tall open card doesn't stretch its row */
+  gap: 0.6rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.toc-topic {
+  border: 1px solid color-mix(in srgb, var(--vscode-textLink-foreground) 25%, transparent);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--vscode-textLink-foreground) 4%, transparent);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.toc-topic:hover {
+  border-color: var(--vscode-textLink-foreground);
+  background: color-mix(in srgb, var(--vscode-textLink-foreground) 9%, transparent);
+}
+
+.toc-topic[open] {
+  grid-column: 1 / -1;
+  border-color: var(--vscode-textLink-foreground);
+}
+
+.toc-topic > summary {
+  display: flex;
+  white-space: nowrap;
+  align-items: center;
+  padding: 0.55rem 0.8rem;
+  list-style: none;
+}
+
+.toc-topic > summary::-webkit-details-marker {
+  display: none;
+}
+
+.toc-topic > summary::before {
+  content: "▸";
+  margin-right: 0.5rem;
+  color: var(--vscode-textLink-foreground);
+  transition: transform 0.15s ease;
+}
+
+.toc-topic[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.toc-topic > summary .count {
+  margin-left: auto;
+}
+
+.toc-topic > :not(summary) {
+  margin-left: 1.1rem;
+  margin-right: 1rem;
+}
+
+.toc-topic ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.toc-topic li {
+  margin: 0.3rem 0;
+}
+
+/* Q number before each question link */
+.qn {
+  display: inline-block;
+  min-width: 2.6em;
+  margin-right: 0.35rem;
+  font-size: 0.8em;
+  font-weight: 700;
+  color: var(--vscode-descriptionForeground);
+}
+
+/* Question links: no underline until hover */
+.toc-topic a,
+.toc-all a {
+  text-decoration: none;
+}
+
+.toc-topic a:hover,
+.toc-all a:hover {
+  text-decoration: underline;
+}
+
+.toc-topic a code,
+.toc-all a code {
+  color: inherit;
+}
+
+/* Reading-order table */
+.toc-all > summary {
+  margin-bottom: 0.5rem;
+  font-size: 1.05em;
+}
+
+.toc-all table {
+  display: table;   /* the page base makes tables scroll blocks; this one fits */
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  border: 1px solid color-mix(in srgb, var(--vscode-textLink-foreground) 25%, transparent);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.toc-all th,
+.toc-all td {
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--vscode-descriptionForeground) 18%, transparent);
+  padding: 0.5rem 0.8rem;
+  vertical-align: middle;
+}
+
+.toc-all tr:last-child td {
+  border-bottom: 0;
+}
+
+.toc-all th {
+  text-align: left;
+  font-size: 0.8em;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--vscode-descriptionForeground);
+  background: color-mix(in srgb, var(--vscode-textLink-foreground) 8%, transparent);
+}
+
+.toc-all tbody tr:hover td {
+  background: color-mix(in srgb, var(--vscode-textLink-foreground) 6%, transparent);
+}
+
+.toc-all td:first-child,
+.toc-all td:last-child {
+  white-space: nowrap;
+  font-size: 0.85em;
+  font-weight: 600;
+  color: var(--vscode-descriptionForeground);
+}
+
+/* Topic name as a small pill */
+.tag {
+  display: inline-block;
+  padding: 0.05em 0.6em;
+  border-radius: 999px;
+  font-size: 0.78em;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--vscode-textLink-foreground);
+  background: color-mix(in srgb, var(--vscode-textLink-foreground) 12%, transparent);
+}
+
+/* Phones: keep only # and Question so the table fits the screen */
+@media (max-width: 640px) {
+  .toc-all th:nth-child(n + 3),
+  .toc-all td:nth-child(n + 3) {
+    display: none;
+  }
+}
