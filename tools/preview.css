@@ -1,0 +1,131 @@
+/*
+  Styles for the VS Code Markdown preview (GitHub ignores CSS).
+  Loaded by "markdown.styles" in .vscode/settings.json.
+  Colours come from the VS Code theme, so they work in light and dark themes.
+*/
+
+/* Everything that opens or closes shows a pointer */
+summary {
+  cursor: pointer;
+}
+
+/* ---- Topic sections: the whole title bar is the toggle ---- */
+
+details:has(> summary h1) > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 1.75rem 0 0.75rem;
+  padding: 0.55rem 0.9rem;
+  border-left: 4px solid var(--vscode-textLink-foreground);
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--vscode-textLink-foreground) 12%, transparent);
+}
+
+details:has(> summary h1) > summary:hover {
+  background: color-mix(in srgb, var(--vscode-textLink-foreground) 20%, transparent);
+}
+
+/* Replace the default marker with an arrow on the same line as the title */
+details:has(> summary h1) > summary::-webkit-details-marker {
+  display: none;
+}
+
+details:has(> summary h1) > summary::before {
+  content: "▸";
+  color: var(--vscode-textLink-foreground);
+  font-size: 1.1em;
+  transition: transform 0.15s ease;
+}
+
+details[open]:has(> summary h1) > summary::before {
+  transform: rotate(90deg);
+}
+
+summary h1 {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: calc(1.45em + 2px);
+  color: var(--vscode-textLink-foreground);
+}
+
+summary h1 sub {
+  vertical-align: middle;
+  font-size: 0.55em;
+  font-weight: normal;
+  color: var(--vscode-descriptionForeground);
+}
+
+/* Question titles inside a section: 2px smaller than the default h2 */
+details:has(> summary h1) h2 {
+  font-size: calc(1.5em - 2px);
+}
+
+/* Indent the questions inside a section */
+details:has(> summary h1) > :not(summary) {
+  margin-left: 1.5rem;
+}
+
+/* ---- "Show answer" toggles under each question ---- */
+
+h2 + details > summary,
+details.q > summary {
+  display: inline-block;
+  margin: 0.25rem 0 0.5rem;
+  padding: 0.2rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--vscode-textLink-foreground) 45%, transparent);
+  border-radius: 999px;
+  color: var(--vscode-textLink-foreground);
+  font-weight: 600;
+  background: color-mix(in srgb, var(--vscode-textLink-foreground) 8%, transparent);
+}
+
+h2 + details > summary:hover,
+details.q > summary:hover {
+  background: color-mix(in srgb, var(--vscode-textLink-foreground) 18%, transparent);
+}
+
+h2 + details > summary::before,
+details.q > summary::before {
+  content: "▸";
+  display: inline-block;
+  margin-right: 0.4rem;
+  transition: transform 0.15s ease;
+}
+
+h2 + details[open] > summary::before,
+details.q[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+/* ---- "Close all sections" link (below "All questions, in reading order") ----
+   Reopens this same file, and sections start closed. Built for GitHub;
+   the VS Code preview may not reload on it. */
+
+.close-all {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.25rem 0.85rem;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--vscode-button-foreground) !important;
+  background: var(--vscode-button-background);
+}
+
+.close-all:hover {
+  background: var(--vscode-button-hoverBackground);
+  text-decoration: none;
+}
+
+/* Show the link only while at least one section is open */
+p:has(> .close-all) {
+  display: none;
+}
+
+body:has(details:has(> summary h1)[open]) p:has(> .close-all) {
+  display: block;
+}

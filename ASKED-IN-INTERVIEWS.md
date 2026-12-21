@@ -11,6 +11,8 @@
 <details>
 <summary><b>JavaScript</b> (9)</summary>
 
+[Go to the JavaScript section](#javascript)
+
 - Q1. [Is everything in JavaScript an object?](#q1-is-everything-in-javascript-an-object)
 - Q2. [What is a prototype, and what is the prototype chain?](#q2-what-is-a-prototype-and-what-is-the-prototype-chain)
 - Q3. [What is the difference between `prototype` and `__proto__`?](#q3-what-is-the-difference-between-prototype-and-__proto__)
@@ -26,6 +28,8 @@
 <details>
 <summary><b>Design principles</b> (2)</summary>
 
+[Go to the Design principles section](#design-principles)
+
 - Q10. [SOLID principles](#q10-solid-principles)
 - Q11. [Dependency injection](#q11-dependency-injection)
 
@@ -34,6 +38,8 @@
 <details>
 <summary><b>TypeScript</b> (2)</summary>
 
+[Go to the TypeScript section](#typescript)
+
 - Q12. [TypeScript: `type` vs `interface`](#q12-typescript-type-vs-interface)
 - Q13. [TypeScript: Record and Omit](#q13-typescript-record-and-omit)
 
@@ -41,6 +47,8 @@
 
 <details>
 <summary><b>React</b> (15)</summary>
+
+[Go to the React section](#react)
 
 - Q14. [Calling a child component's method from the parent](#q14-calling-a-child-components-method-from-the-parent)
 - Q15. [Controlled vs uncontrolled components](#q15-controlled-vs-uncontrolled-components)
@@ -63,6 +71,8 @@
 <details>
 <summary><b>Database</b> (11)</summary>
 
+[Go to the Database section](#database)
+
 - Q29. [What is database normalization? (1NF, 2NF, 3NF)](#q29-what-is-database-normalization-1nf-2nf-3nf)
 - Q30. [SQL joins and the differences between them](#q30-sql-joins-and-the-differences-between-them)
 - Q31. [How do you find the second-highest salary?](#q31-how-do-you-find-the-second-highest-salary)
@@ -80,6 +90,8 @@
 <details>
 <summary><b>System design</b> (2)</summary>
 
+[Go to the System design section](#system-design)
+
 - Q40. [Load balancer, circuit breaker and idempotency](#q40-load-balancer-circuit-breaker-and-idempotency)
 - Q41. [How do you stop two users from booking the same ticket?](#q41-how-do-you-stop-two-users-from-booking-the-same-ticket)
 
@@ -87,6 +99,8 @@
 
 <details>
 <summary><b>Node.js & backend</b> (8)</summary>
+
+[Go to the Node.js & backend section](#nodejs--backend)
 
 - Q42. [How do you prevent duplicate API requests?](#q42-how-do-you-prevent-duplicate-api-requests)
 - Q43. [How do you secure REST APIs?](#q43-how-do-you-secure-rest-apis)
@@ -102,6 +116,8 @@
 <details>
 <summary><b>AWS & DevOps</b> (2)</summary>
 
+[Go to the AWS & DevOps section](#aws--devops)
+
 - Q50. [How do you give a user access to one particular S3 bucket?](#q50-how-do-you-give-a-user-access-to-one-particular-s3-bucket)
 - Q51. [Do you work on CI/CD? How do you use GitLab CI/CD?](#q51-do-you-work-on-cicd-how-do-you-use-gitlab-cicd)
 
@@ -109,6 +125,8 @@
 
 <details>
 <summary><b>Real-world scenarios</b> (3)</summary>
+
+[Go to the Real-world scenarios section](#real-world-scenarios)
 
 - Q52. [API response time suddenly jumps from 200 ms to 5 seconds. What do you do?](#q52-api-response-time-suddenly-jumps-from-200-ms-to-5-seconds-what-do-you-do)
 - Q53. [Payment is successful, but the order is still "pending". How do you handle it?](#q53-payment-is-successful-but-the-order-is-still-pending-how-do-you-handle-it)
@@ -118,6 +136,8 @@
 
 <details>
 <summary><b>Ownership & teamwork</b> (6)</summary>
+
+[Go to the Ownership & teamwork section](#ownership--teamwork)
 
 - Q55. [How would you take ownership of a completely new feature?](#q55-how-would-you-take-ownership-of-a-completely-new-feature)
 - Q56. [Your manager gives you a five-day task but expects it in two days. What do you do?](#q56-your-manager-gives-you-a-five-day-task-but-expects-it-in-two-days-what-do-you-do)
@@ -130,6 +150,8 @@
 
 <details>
 <summary><b>AI tools</b> (8)</summary>
+
+[Go to the AI tools section](#ai-tools)
 
 - Q61. [What is Claude Code?](#q61-what-is-claude-code)
 - Q62. [Claude Code: modes](#q62-claude-code-modes)
@@ -144,6 +166,8 @@
 
 <details>
 <summary><b>Behavioural & HR</b> (8)</summary>
+
+[Go to the Behavioural & HR section](#behavioural--hr)
 
 - Q69. [Why are you looking for a job change?](#q69-why-are-you-looking-for-a-job-change)
 - Q70. [What is your biggest professional achievement?](#q70-what-is-your-biggest-professional-achievement)
@@ -240,7 +264,14 @@
 
 </details>
 
+<p align="right"><a href="ASKED-IN-INTERVIEWS.md" class="close-all">Close all sections</a></p>
+
 ---
+
+<a id="javascript"></a>
+
+<details class="section">
+<summary><h1>JavaScript <sub>(Q1–Q9)</sub></h1></summary>
 
 ## Q1. Is everything in JavaScript an object?
 
@@ -929,6 +960,7 @@ More: [03-prototypes/learn.md](03-prototypes/learn.md)
 </details>
 
 ---
+
 ## Q6. call, apply and bind
 
 <details class="q">
@@ -1278,6 +1310,13 @@ More: [05-functional/learn.md](05-functional/learn.md)
 
 ---
 
+</details><!-- /section -->
+
+<a id="design-principles"></a>
+
+<details class="section">
+<summary><h1>Design principles <sub>(Q10–Q11)</sub></h1></summary>
+
 ## Q10. SOLID principles
 
 <details class="q">
@@ -1485,6 +1524,13 @@ More: [25-testing-quality/learn.md](25-testing-quality/learn.md), section 9
 
 ---
 
+</details><!-- /section -->
+
+<a id="typescript"></a>
+
+<details class="section">
+<summary><h1>TypeScript <sub>(Q12–Q13)</sub></h1></summary>
+
 ## Q12. TypeScript: `type` vs `interface`
 
 <details class="q">
@@ -1557,6 +1603,7 @@ More: [20-typescript/learn.md](20-typescript/learn.md), section 3
 </details>
 
 ---
+
 ## Q13. TypeScript: Record and Omit
 
 <details class="q">
@@ -1628,6 +1675,13 @@ More: [20-typescript/learn.md](20-typescript/learn.md), section 8
 </details>
 
 ---
+
+</details><!-- /section -->
+
+<a id="react"></a>
+
+<details class="section">
+<summary><h1>React <sub>(Q14–Q28)</sub></h1></summary>
 
 ## Q14. Calling a child component's method from the parent
 
@@ -1775,6 +1829,7 @@ More: [13-react/learn.md](13-react/learn.md), section 14
 </details>
 
 ---
+
 ## Q16. What are Error Boundaries?
 
 <details class="q">
@@ -2382,6 +2437,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), section 2 · [13
 </details>
 
 ---
+
 ## Q22. What causes a React component to re-render?
 
 <details class="q">
@@ -2674,6 +2730,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), section 3
 </details>
 
 ---
+
 ## Q25. `useMemo` vs `useCallback`
 
 <details class="q">
@@ -2864,6 +2921,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), sections 4–6
 </details>
 
 ---
+
 ## Q27. Rendering a list with lakhs of items in React
 
 <details class="q">
@@ -2942,6 +3000,7 @@ More: [16-react-advanced/learn.md](16-react-advanced/learn.md), section 7
 </details>
 
 ---
+
 ## Q28. Context API vs Redux: how do you choose?
 
 <details class="q">
@@ -3035,6 +3094,14 @@ More: [13-react/learn.md](13-react/learn.md), sections 12–13 · [16-react-adva
 </details>
 
 ---
+
+</details><!-- /section -->
+
+<a id="database"></a>
+
+<details class="section">
+<summary><h1>Database <sub>(Q29–Q39)</sub></h1></summary>
+
 ## Q29. What is database normalization? (1NF, 2NF, 3NF)
 
 <details class="q">
@@ -3860,6 +3927,7 @@ More: [22-sql/learn.md](22-sql/learn.md), sections 7 and 13 · [21-mongodb/learn
 </details>
 
 ---
+
 ## Q35. What are ACID properties?
 
 <details class="q">
@@ -4502,6 +4570,13 @@ More: [22-sql/learn.md](22-sql/learn.md), section 14
 
 ---
 
+</details><!-- /section -->
+
+<a id="system-design"></a>
+
+<details class="section">
+<summary><h1>System design <sub>(Q40–Q41)</sub></h1></summary>
+
 ## Q40. Load balancer, circuit breaker and idempotency
 
 <details class="q">
@@ -4634,6 +4709,7 @@ More: [23-system-design/learn.md](23-system-design/learn.md), sections 3, 8, 9 �
 </details>
 
 ---
+
 ## Q41. How do you stop two users from booking the same ticket?
 
 <details class="q">
@@ -4734,6 +4810,14 @@ More: [21-mongodb/learn.md](21-mongodb/learn.md), section 12 · [22-sql/learn.md
 </details>
 
 ---
+
+</details><!-- /section -->
+
+<a id="nodejs--backend"></a>
+
+<details class="section">
+<summary><h1>Node.js & backend <sub>(Q42–Q49)</sub></h1></summary>
+
 ## Q42. How do you prevent duplicate API requests?
 
 <details class="q">
@@ -5442,6 +5526,7 @@ More: [17-node-advanced/learn.md](17-node-advanced/learn.md), sections 1–4 · 
 </details>
 
 ---
+
 ## Q47. How do you debug production bugs, and how do you log?
 
 <details class="q">
@@ -5536,6 +5621,7 @@ More: [17-node-advanced/learn.md](17-node-advanced/learn.md), sections 9 and 12 
 </details>
 
 ---
+
 ## Q48. What is load testing, and how do you do it?
 
 <details class="q">
@@ -5756,6 +5842,13 @@ More: [17-node-advanced/learn.md](17-node-advanced/learn.md) · [23-system-desig
 </details>
 
 ---
+
+</details><!-- /section -->
+
+<a id="aws--devops"></a>
+
+<details class="section">
+<summary><h1>AWS & DevOps <sub>(Q50–Q51)</sub></h1></summary>
 
 ## Q50. How do you give a user access to one particular S3 bucket?
 
@@ -6096,6 +6189,13 @@ More: [26-devops-aws/learn.md](26-devops-aws/learn.md) section 8 (CI/CD pipeline
 
 ---
 
+</details><!-- /section -->
+
+<a id="real-world-scenarios"></a>
+
+<details class="section">
+<summary><h1>Real-world scenarios <sub>(Q52–Q54)</sub></h1></summary>
+
 ## Q52. API response time suddenly jumps from 200 ms to 5 seconds. What do you do?
 
 <details class="q">
@@ -6301,6 +6401,13 @@ More: Q47 (production debugging) · Q51 (CI/CD)
 </details>
 
 ---
+
+</details><!-- /section -->
+
+<a id="ownership--teamwork"></a>
+
+<details class="section">
+<summary><h1>Ownership & teamwork <sub>(Q55–Q60)</sub></h1></summary>
 
 ## Q55. How would you take ownership of a completely new feature?
 
@@ -6620,6 +6727,13 @@ Stuck ─▶ "What have you tried?" ─▶ hint / question ─▶ they solve it 
 </details>
 
 ---
+
+</details><!-- /section -->
+
+<a id="ai-tools"></a>
+
+<details class="section">
+<summary><h1>AI tools <sub>(Q61–Q68)</sub></h1></summary>
 
 ## Q61. What is Claude Code?
 
@@ -7095,6 +7209,13 @@ Human PR review (same bar as any code) ──▶ merge
 
 ---
 
+</details><!-- /section -->
+
+<a id="behavioural--hr"></a>
+
+<details class="section">
+<summary><h1>Behavioural & HR <sub>(Q69–Q76)</sub></h1></summary>
+
 ## Q69. Why are you looking for a job change?
 
 <details class="q">
@@ -7138,6 +7259,7 @@ The answer should be **20% past, 80% future**.
 </details>
 
 ---
+
 ## Q70. What is your biggest professional achievement?
 
 <details class="q">
@@ -7185,6 +7307,7 @@ Situation ─▶ Task ─▶ Action (what I did) ─▶ Result (a number)
 </details>
 
 ---
+
 ## Q71. What motivates you as a developer?
 
 <details class="q">
@@ -7223,6 +7346,7 @@ Impact on users  ─▶  Quality (fast, reliable, maintainable)  ─▶  Learnin
 </details>
 
 ---
+
 ## Q72. What is your biggest weakness?
 
 <details class="q">
@@ -7266,6 +7390,7 @@ Real weakness  ─▶  Its impact (honest)  ─▶  What I do now  ─▶  Resul
 </details>
 
 ---
+
 ## Q73. How do you handle feedback from your manager?
 
 <details class="q">
@@ -7311,6 +7436,7 @@ Listen ─▶ Clarify (ask for an example) ─▶ Act ─▶ Follow up later
 </details>
 
 ---
+
 ## Q74. Where do you see yourself in three years?
 
 <details class="q">
@@ -7355,6 +7481,7 @@ get reviewed                    review and mentor others
 </details>
 
 ---
+
 ## Q75. Why should we hire you?
 
 <details class="q">
@@ -7400,6 +7527,7 @@ Before the interview, read the job description and pick the **3 things it asks f
 </details>
 
 ---
+
 ## Q76. "Do you have any questions for me?"
 
 <details class="q">
@@ -7439,6 +7567,9 @@ Linking their answer to your experience is the best way to end an interview.
 </details>
 
 ---
+
+</details><!-- /section -->
+
 <!--
 TEMPLATE FOR NEW QUESTIONS
 Insert in prerequisite order, renumber, and update Contents.
