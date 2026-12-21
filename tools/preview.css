@@ -280,3 +280,27 @@ details.q[open] > summary::before {
     display: none;
   }
 }
+
+/* ---- "Contents" heading ---- */
+
+#contents {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.35rem;
+  border-bottom: 0;
+}
+
+#contents::before {
+  content: "";
+  flex: none;
+  width: 6px;
+  height: 1.3em;
+  border-radius: 3px;
+  background: var(--vscode-textLink-foreground);
+}
+
+#contents + p {
+  margin-bottom: 1rem;
+  color: var(--vscode-descriptionForeground);
+}

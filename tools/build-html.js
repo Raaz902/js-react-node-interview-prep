@@ -294,11 +294,99 @@ li > ul, li > ol { margin: 0.25em 0 0; }
 strong, b { font-weight: 700; }
 [id] { scroll-margin-top: 100px; }    /* clear the sticky site header */
 details, details > * { max-height: none; height: auto; }   /* no site rule may cap a section */
+
+/* ---- Page header (hero) ---- */
+.iq-hero {
+  position: relative;
+  overflow: hidden;
+  margin: 0 0 2.5rem;
+  padding: 2.25rem 2rem 2rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #0e7490 0%, #21a7d0 65%, #38bdf8 100%);
+  color: #ffffff;
+  box-shadow: 0 12px 32px -14px rgba(14, 116, 144, 0.55);
+}
+
+/* Soft decorative circles */
+.iq-hero::before,
+.iq-hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+}
+.iq-hero::before { width: 260px; height: 260px; right: -80px; top: -110px; }
+.iq-hero::after  { width: 160px; height: 160px; right: 90px; bottom: -100px; }
+
+.iq-eyebrow {
+  display: inline-block;
+  margin: 0 0 0.9rem;
+  padding: 0.2rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.iq-hero h1 {
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  letter-spacing: -0.01em;
+  color: #ffffff;
+}
+
+.iq-lead {
+  max-width: 62ch;
+  margin: 0 0 1.4rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.92);
+}
+.iq-lead strong { color: #ffffff; }
+
+.iq-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.iq-stats li {
+  margin: 0;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 0.875rem;
+}
+.iq-stats b { font-size: 1rem; }
+
+@media (max-width: 640px) {
+  .iq-hero { padding: 1.75rem 1.25rem 1.5rem; border-radius: 12px; }
+}
 `;
 
   // The site has its own .section class (max-height: 7vh), so use a name only this page has
   const reactBody = bodyWithTools
-    .replace(/<h1 id="[^"]*">[^<]*<\/h1>/, `<h1 id="top">${PAGE_TITLE}</h1>`)
+    .replace(/<h1 id="[^"]*">[^<]*<\/h1>\s*<blockquote>\s*<p>([\s\S]*?)<\/p>\s*<\/blockquote>/, (_, intro) => {
+      const questions = (bodyWithTools.match(/<h2 id="q\d+/g) || []).length;
+      const topics = (bodyWithTools.match(/<details class="section">/g) || []).length;
+      const updated = new Date().toLocaleDateString('en-GB', { month: 'short', year: 'numeric' });
+      return `<header class="iq-hero">
+<p class="iq-eyebrow">Real interview questions</p>
+<h1 id="top">${PAGE_TITLE}</h1>
+<p class="iq-lead">${intro.replace(/\n/g, ' ')}</p>
+<ul class="iq-stats">
+<li><b>${questions}</b> questions</li>
+<li><b>${topics}</b> topics</li>
+<li>Updated <b>${updated}</b></li>
+</ul>
+</header>`;
+    })
     .replace(/<details class="section">/g, '<details class="iq-section">');
   const lightTheme = fs.readFileSync(require.resolve('highlight.js/styles/github.css'), 'utf8');
   const fullCss = baseCss + themeCss.slice(themeCss.indexOf('a { color')) .replace(/@media \(prefers-color-scheme: dark\)[\s\S]*?\n}\n/, '') +
