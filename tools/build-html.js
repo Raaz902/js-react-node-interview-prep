@@ -293,9 +293,13 @@ li { margin: 0.25em 0; }
 li > ul, li > ol { margin: 0.25em 0 0; }
 strong, b { font-weight: 700; }
 [id] { scroll-margin-top: 100px; }    /* clear the sticky site header */
+details, details > * { max-height: none; height: auto; }   /* no site rule may cap a section */
 `;
 
-  const reactBody = bodyWithTools.replace(/<h1 id="[^"]*">[^<]*<\/h1>/, `<h1 id="top">${PAGE_TITLE}</h1>`);
+  // The site has its own .section class (max-height: 7vh), so use a name only this page has
+  const reactBody = bodyWithTools
+    .replace(/<h1 id="[^"]*">[^<]*<\/h1>/, `<h1 id="top">${PAGE_TITLE}</h1>`)
+    .replace(/<details class="section">/g, '<details class="iq-section">');
   const lightTheme = fs.readFileSync(require.resolve('highlight.js/styles/github.css'), 'utf8');
   const fullCss = baseCss + themeCss.slice(themeCss.indexOf('a { color')) .replace(/@media \(prefers-color-scheme: dark\)[\s\S]*?\n}\n/, '') +
     '\n' + fs.readFileSync(path.join(__dirname, 'preview.css'), 'utf8') +
